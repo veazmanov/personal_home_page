@@ -539,6 +539,10 @@ article a:not(.home-tile):not(.project-tile):hover {
     margin-left: 0.1em;
 }
 
+.cc0-badge {
+    vertical-align: middle;
+}
+
 .copyright-link {
     display: inline-block;
     margin-top: 0.5rem;
