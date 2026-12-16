@@ -6,6 +6,10 @@ include "partials/header.php";
 
 <ul>
 <li>
+<a href="https://drive.vjbe.net/2026-12-15-main-v2.pdf">Four Weddings and Two Conjoined Truncated Cones</a> (December 2026)
+</li>
+
+<li>
 <a href="https://drive.vjbe.net/2026-10-22-cdh-slides-v5.pdf">Plain Old Text | Centre for Digital Humanities</a> (October 2026)
 </li>
 
