@@ -4,9 +4,14 @@ include "partials/header.php";
 ?>
 <h1><?= htmlspecialchars($title) ?></h1>
 
-<p><em>Things I am playing with at the moment. Last updated November 2026.</em></p>
+<p><em>Things I am playing with at the moment. Last updated December 2026.</em></p>
 
 <ul class="bare-links">
+    <li>Launched Ibid, the HPS chatbot:
+        <ul>
+            <li><a href="https://ibid.vjbe.net/">https://ibid.vjbe.net/</a></li>
+        </ul>
+    </li>
     <li>Taking the courses <em>Philosophy of Science 2</em> and <em>History of Knowledge 2</em> at Utrecht University. Here are my reading lists:
         <ul>
             <li>Philosophy of Science 2: <a href="https://notes.vjbe.net/4v5bf/">https://notes.vjbe.net/4v5bf/</a></li>
@@ -23,12 +28,16 @@ include "partials/header.php";
             <li><a href="https://agoodidea.vjbe.net">https://agoodidea.vjbe.net</a></li>
         </ul>
     </li>
-    <li>Pushing for better public transport in Plovdiv. I mapped the city's bus network from open data (Plovdiv Transit), and asked the municipality, under Bulgaria's freedom-of-information law, for its timetables and bus GPS data. Reply due 30 November.
+    <li>Pushing for better public transport in Plovdiv:
         <ul>
-            <li><a href="https://plovdiv-transit.azmanov.net/">https://plovdiv-transit.azmanov.net/</a></li>
-            <li><a href="https://drive.vjbe.net/2026-11-16-zayavlenie-zdoi-16.11.2026.pdf">https://drive.vjbe.net/2026-11-16-zayavlenie-zdoi-16.11.2026.pdf</a></li>
+            <li><a href="/plovdiv-buses">https://azmanov.net/plovdiv-buses</a></li>
         </ul>
     </li>
+</ul>
+
+<h2>November 2026</h2>
+
+<ul class="bare-links">
     <li>Actively developing Penny Post:
         <ul>
             <li><a href="https://pennypost.vjbe.net/correspondence">https://pennypost.vjbe.net/correspondence</a></li>

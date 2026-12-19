@@ -12,7 +12,7 @@ include "partials/header.php";
         <h2>A Good ID(ea)</h2>
         <p>Campaign to re-introduce a physical student card at the UU.</p>
     </a>
-    <a class="project-tile" href="https://plovdiv-transit.azmanov.net/">
+    <a class="project-tile" href="/plovdiv-buses">
         <h2>Plovdiv Transit</h2>
         <p>Pushing for better public transport in Plovdiv, starting with open timetables and bus GPS data.</p>
     </a>
