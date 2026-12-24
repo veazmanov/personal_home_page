@@ -230,7 +230,7 @@ footer {
 
     text-align: center;
 
-    color: #888;
+    color: var(--muted);
     font-size: 0.85rem;
 }
 
@@ -587,10 +587,6 @@ article a:not(.home-tile):not(.project-tile):hover {
     color: var(--muted) !important;
 }
 
-.clip-tag span {
-    opacity: 0.6;
-}
-
 .clip-pill:hover,
 .clip-tag:hover {
     border-color: var(--hover);
@@ -762,7 +758,7 @@ article a:not(.home-tile):not(.project-tile):hover {
 }
 
 .attribution {
-    color: #bbb;
+    color: var(--muted);
     font-size: 0.8rem;
 }
 

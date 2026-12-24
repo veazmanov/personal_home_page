@@ -1,5 +1,6 @@
 <?php
 $title = "Plovdiv Buses";
+$description = "A campaign for better public transport in Plovdiv, starting with open timetables and bus GPS data.";
 $backHref = "campaigns";
 $backLabel = "Campaigns";
 include "partials/header.php";

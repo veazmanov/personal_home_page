@@ -1,6 +1,7 @@
 
 <?php
 $title = "Text";
+$description = "Blog posts and essays by Victor Azmanov, including the history of science and mathematics.";
 include "partials/header.php";
 ?>
 <p class="site-quote">&ldquo;In the beginning was the Word&rdquo;</p>

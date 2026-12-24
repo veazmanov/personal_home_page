@@ -16,6 +16,7 @@ if (!isset($tagCounts[$tag])) $tag = '';
 $shown = array_filter($videos, fn($v) => $tag === '' || in_array($tag, $v['tags'], true));
 
 $title = "Videos";
+$description = "Talks, educational videos and animations by Victor Azmanov.";
 include "partials/header.php";
 ?>
 <h1><?= h($title) ?></h1>

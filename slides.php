@@ -1,6 +1,7 @@
 
 <?php
 $title = "Slides";
+$description = "Slides from presentations and talks by Victor Azmanov.";
 include "partials/header.php";
 ?>
 

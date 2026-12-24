@@ -1,5 +1,6 @@
 <?php
 $title = "On the 'net";
+$description = "Internet curiosities and delights, collected by Victor Azmanov.";
 include "partials/header.php";
 ?>
 <h1><?= htmlspecialchars($title) ?></h1>

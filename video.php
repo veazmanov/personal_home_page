@@ -15,6 +15,7 @@ if (!$v) {
 }
 
 $title = $v['title'];
+$description = "Watch “{$v['title']}”, a video by Victor Azmanov.";
 $backHref = "videos";
 $backLabel = "All videos";
 include "partials/header.php";

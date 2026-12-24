@@ -1,5 +1,6 @@
 <?php
 $title = "Now";
+$description = "What Victor Azmanov is working on at the moment: courses, projects and campaigns.";
 include "partials/header.php";
 ?>
 <h1><?= htmlspecialchars($title) ?></h1>

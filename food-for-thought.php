@@ -1,5 +1,6 @@
 <?php
 $title = "Food For Thought";
+$description = "A short list of thought-provoking reading, collected by Victor Azmanov.";
 include "partials/header.php";
 ?>
 <h1><?= htmlspecialchars($title) ?></h1>

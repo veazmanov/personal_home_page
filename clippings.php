@@ -1,5 +1,6 @@
 <?php
 $title = "Web Clippings";
+$description = "Articles, audio and videos from around the web, collected by Victor Azmanov.";
 include "partials/header.php";
 
 $clippings = json_decode(file_get_contents(__DIR__ . '/data/clippings.json'), true) ?? [];

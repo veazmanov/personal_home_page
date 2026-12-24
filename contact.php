@@ -1,6 +1,7 @@
 
 <?php
 $title = "Contact";
+$description = "How to get in touch with Victor Azmanov by email, Penny Post or snail mail.";
 include "partials/header.php";
 ?>
 <div class="contact-page">

@@ -1,5 +1,6 @@
 <?php
 $title = "Code";
+$description = "Web apps and experiments by Victor Azmanov, including Penny Post, Timeline and Plain Old Text.";
 include "partials/header.php";
 ?>
     <h1><?= htmlspecialchars($title) ?></h1>

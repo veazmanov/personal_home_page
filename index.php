@@ -1,5 +1,6 @@
 <?php
 $title = "Victor Azmanov";
+$description = "The personal home page of Victor Azmanov: writing, slides, videos, web apps, campaigns and web clippings.";
 $showSiteHeader = true;
 include "partials/header.php";
 ?>

@@ -1,5 +1,6 @@
 <?php
 $title = "Copyright";
+$description = "Everything Victor Azmanov has made on this site is dedicated to the public domain under CC0 1.0.";
 include "partials/header.php";
 ?>
 <h1><?= htmlspecialchars($title) ?></h1>

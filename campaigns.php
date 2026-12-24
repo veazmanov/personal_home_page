@@ -1,5 +1,6 @@
 <?php
 $title = "Campaigns";
+$description = "Advocacy projects by Victor Azmanov: a physical student card in Utrecht and better public transport in Plovdiv.";
 include "partials/header.php";
 ?>
     <h1><?= htmlspecialchars($title) ?></h1>
