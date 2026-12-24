@@ -45,7 +45,9 @@ include "partials/header.php";
     <?php foreach ($v['links'] ?? [] as $link): ?>
         <li><a href="<?= h($link['url']) ?>" target="_blank" rel="noopener"><?= h($link['label']) ?></a></li>
     <?php endforeach; ?>
-    <li><a href="<?= h($v['src']) ?>">Direct download</a></li>
+    <?php if (!empty($v['src'])): ?>
+        <li><a href="<?= h($v['src']) ?>">Direct download</a></li>
+    <?php endif; ?>
 </ul>
 
 <?php include "partials/footer.php"; ?>

@@ -623,6 +623,7 @@ article a:not(.home-tile):not(.project-tile):hover {
     display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
+    border: 0;
     background: #000;
 }
 

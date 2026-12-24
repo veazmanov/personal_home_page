@@ -3,7 +3,8 @@
 //
 // Fields:
 //   title        (required)
-//   src          (required) URL of the video file
+//   src          URL of the video file (required unless youtube is set)
+//   youtube      YouTube video ID, embedded when there is no src
 //   date         "YYYY-MM-DD", "YYYY-MM" or "YYYY" — newest first
 //   tags         ["talk", ...]
 //   note         short line shown next to the date (HTML allowed)
@@ -19,7 +20,7 @@ function load_videos(): array
     $videos = [];
     foreach (glob(__DIR__ . '/../data/videos/*.json') as $file) {
         $v = json_decode(file_get_contents($file), true);
-        if (!is_array($v) || empty($v['title']) || empty($v['src'])) {
+        if (!is_array($v) || empty($v['title']) || (empty($v['src']) && empty($v['youtube']))) {
             continue; // skip broken files rather than break the page
         }
         $v['slug'] = basename($file, '.json');
@@ -64,10 +65,18 @@ if (!function_exists('h')) {
     }
 }
 
-// The <video> element plus its fallback. #t=0.1 makes Safari show the
-// first frame as a thumbnail instead of a black box.
+// The <video> element plus its fallback, or a YouTube embed if there's no file.
+// #t=0.1 makes Safari show the first frame as a thumbnail instead of a black box.
 function video_player(array $v): string
 {
+    if (empty($v['src'])) {
+        $id = rawurlencode($v['youtube']);
+        $title = h($v['title']);
+        return <<<HTML
+        <iframe class="video-player" src="https://www.youtube-nocookie.com/embed/{$id}" title="{$title}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        HTML;
+    }
+
     $src = h($v['src']);
     return <<<HTML
     <video class="video-player" controls preload="metadata" playsinline src="{$src}#t=0.1">
