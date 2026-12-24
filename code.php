@@ -8,6 +8,10 @@ include "partials/header.php";
 <span class="attribution">— Linus Torvalds, “The mind behind Linux”, TED interview (2016)</span></p>
 
 <section class="project-grid">
+    <a class="project-tile" href="https://timeline.app.vjbe.net/">
+        <h2>Timeline</h2>
+        <p>Map a person’s life, letters, and publications.</p>
+    </a>
     <a class="project-tile" href="https://pennypost.vjbe.net">
         <h2>Penny Post</h2>
         <p>Write letters.</p>
