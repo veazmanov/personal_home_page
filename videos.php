@@ -11,7 +11,7 @@ foreach ($videos as $v) {
     }
 }
 ksort($tagCounts);
-if (!isset($tagCounts[$tag])) $tag = '';
+if (!is_string($tag) || !isset($tagCounts[$tag])) $tag = ''; // ?tag[]=x arrives as an array
 
 $shown = array_filter($videos, fn($v) => $tag === '' || in_array($tag, $v['tags'], true));
 

@@ -37,11 +37,6 @@ include "partials/header.php";
           <h2>Web Clippings</h2>
           <p>Cool stuff on the 'net, and memes.</p>
       </a>
-    <!-- <a class="home-tile" href="on_the_net">
-        <h2>On the 'Net</h2>
-        <p>Internet curiosities and delights.</p>
-    </a> -->
-  
 </div>
 </section>
 <?php include "partials/footer.php"; ?>

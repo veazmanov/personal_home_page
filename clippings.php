@@ -8,7 +8,8 @@ $types = ['text' => 'Text', 'audio' => 'Audio', 'video' => 'Video'];
 
 $type = $_GET['type'] ?? '';
 $tag  = $_GET['tag'] ?? '';
-if (!isset($types[$type])) $type = '';
+if (!is_string($type) || !isset($types[$type])) $type = ''; // ?type[]=x arrives as an array
+if (!is_string($tag)) $tag = '';
 
 // Count tags among clippings of the current type
 $tagCounts = [];

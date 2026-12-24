@@ -112,30 +112,6 @@ dd {
 
 
 /* =========================
-   Name tile
-========================= */
-
-.home-title-tile {
-    display: flex;
-
-    align-items: center;
-    justify-content: center;
-
-    padding: 1rem;
-
-    text-align: center;
-}
-
-
-.home-title-tile h1 {
-    margin: 0;
-
-    font-size: 1.3rem;
-    font-weight: 500;
-}
-
-
-/* =========================
    Homepage cards
 ========================= */
 
@@ -256,28 +232,16 @@ footer {
     }
 
 
-    .home-title-tile {
-        padding: 1rem;
-    }
-
-
-    .home-title-tile h1 {
-        font-size: 1.5rem;
-    }
-
-
     .home-tile {
         width: 100%;
     }
 }
+
+
 /* =========================
    Name/photo header
 ========================= */
 
-
-
-/* Change these two existing selectors — add :not(.project-tile) so the
-/* Replace the existing .home-header block with: */
 
 .site-header {
     display: flex;
@@ -285,24 +249,6 @@ footer {
     align-items: center;
     text-align: center;
     margin-bottom: 2rem;
-}
-
-.site-header .profile-pic {
-    margin-bottom: 0.75rem;
-}
-
-.site-header h1 {
-    margin: 0;
-    font-size: 1.3rem;
-    font-weight: 500;
-}
-
-.site-header-name {
-    text-decoration: none;
-}
-
-.site-header-name:hover {
-    text-decoration: underline;
 }
 
 .site-header .profile-pic {
@@ -335,11 +281,8 @@ article a:not(.home-tile):not(.project-tile):hover {
 }
 
 
-/* Add this new block anywhere (e.g. right after the "Homepage cards"
-   section) — mirrors .home-tile's look, in its own grid: */
-
 /* =========================
-   Project tiles (wip.php)
+   Project tiles (code, text, campaigns, wip)
 ========================= */
 
 .project-grid {
@@ -393,37 +336,9 @@ article a:not(.home-tile):not(.project-tile):hover {
     transform: translate(2px, -2px);
 }
 
-/* Add this near the .project-grid rules in style.css */
-
 .project-section-heading {
     margin-top: 2.5rem;
 }
-
-/* =========================
-   Contact button (contact.php)
-========================= */
-
-.contact-button {
-    display: inline-block;
-
-    margin: 1rem 0 1.5rem;
-    padding: 0.75rem 1.5rem;
-
-    background: var(--text);
-    color: var(--background);
-
-    border-radius: 8px;
-
-    font-weight: 500;
-    text-decoration: none !important;
-
-    transition: opacity 0.15s ease;
-}
-
-.contact-button:hover {
-    opacity: 0.85;
-}
-
 
 /* =========================
    Video pages
@@ -445,7 +360,8 @@ article a:not(.home-tile):not(.project-tile):hover {
     padding-left: 1.25rem;
 }
 
-/* ========================= Top contact link
+/* =========================
+   Top contact link
 ========================= */
 
 .top-links {
@@ -479,7 +395,6 @@ article a:not(.home-tile):not(.project-tile):hover {
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
     transform: translateY(-1px);
 }
-
 
 
 /* =========================
@@ -553,6 +468,8 @@ article a:not(.home-tile):not(.project-tile):hover {
     font-size: 0.95rem;
     margin: 0 0 1.5rem;
 }
+
+
 /* =========================
    Web clippings (clippings.php)
 ========================= */

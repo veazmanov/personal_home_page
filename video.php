@@ -1,7 +1,8 @@
 <?php
 require __DIR__ . '/lib/videos.php';
 
-$v = find_video($_GET['v'] ?? '');
+$slug = $_GET['v'] ?? '';
+$v = is_string($slug) ? find_video($slug) : null; // ?v[]=x arrives as an array
 
 if (!$v) {
     http_response_code(404);
