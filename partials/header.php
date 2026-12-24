@@ -10,7 +10,7 @@ $title = $title ?? "Victor Azmanov";
 
     <title><?= htmlspecialchars($title) ?></title>
 
-    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/style.css?v=<?= filemtime(__DIR__ . '/../style.css') ?>">
     <link rel="me" href="https://orcid.org/0009-0005-2574-3948">
 </head>
 
