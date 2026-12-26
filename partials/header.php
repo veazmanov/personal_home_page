@@ -11,6 +11,18 @@ $title = $title ?? "Victor Azmanov";
     <title><?= htmlspecialchars($title) ?></title>
 <?php if (!empty($description)): ?>
     <meta name="description" content="<?= htmlspecialchars($description) ?>">
+
+    <!-- Link previews. A page can set $canonicalPath if its URL needs a query string. -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Victor Azmanov">
+    <meta property="og:title" content="<?= htmlspecialchars($title) ?>">
+    <meta property="og:description" content="<?= htmlspecialchars($description) ?>">
+    <meta property="og:url" content="<?= htmlspecialchars('https://vjbe.net' . ($canonicalPath ?? strtok($_SERVER['REQUEST_URI'] ?? '/', '?'))) ?>">
+    <meta property="og:image" content="https://vjbe.net/preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Victor Azmanov, vjbe.net">
+    <meta name="twitter:card" content="summary_large_image">
 <?php endif; ?>
 
     <link rel="stylesheet" href="/style.css?v=<?= filemtime(__DIR__ . '/../style.css') ?>">
