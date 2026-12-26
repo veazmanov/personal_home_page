@@ -24,7 +24,7 @@ include "partials/header.php";
 <ul class="bare-links">
     <li>16 November 2026: Request sent to the municipality.
         <ul>
-            <li><a href="https://drive.vjbe.net/2026-11-16-zayavlenie-zdoi-16.11.2026.pdf">https://drive.vjbe.net/2026-11-16-zayavlenie-zdoi-16.11.2026.pdf</a></li>
+            <li><a href="https://drive.vjbe.net/2026-11-16-zayavlenie-zdoi-redacted.pdf">https://drive.vjbe.net/2026-11-16-zayavlenie-zdoi-redacted.pdf</a></li>
         </ul>
     </li>
     <li>30 November 2026: Original reply deadline.</li>
