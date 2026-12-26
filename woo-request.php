@@ -1,5 +1,5 @@
 <?php
-$title = "Woo Request";
+$title = "How much is the UU paying for UU AI-Chat?";
 $description = "A freedom-of-information request asking Utrecht University what it pays for the AI models behind UU AI-Chat.";
 $backHref = "campaigns";
 $backLabel = "Campaigns";
@@ -12,6 +12,8 @@ include "partials/header.php";
 <h2>What I asked for</h2>
 
 <p>Under the <em>Wet open overheid</em> (Woo), the Dutch freedom-of-information law, I asked the university for documents, such as invoices and payment overviews, showing what it has paid or owes since 1 January 2025 for the use of Microsoft Azure OpenAI language models in UU AI-Chat. That includes payments made through an intermediary, such as SURF or a reseller.</p>
+
+<p>UU AI-Chat is available at <a href="https://aichat.uu.nl/">https://aichat.uu.nl/</a>.</p>
 
 <h2>Timeline</h2>
 

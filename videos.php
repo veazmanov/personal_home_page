@@ -53,6 +53,20 @@ include "partials/header.php";
     <?php endforeach; ?>
 </div>
 
+<?php if ($tag === ''): ?>
+<div class="video-feed">
+    <h2 style="margin: 0">Captioned by me</h2>
+    <div class="video-card" id="bell-1990">
+        <a href="https://bell-1990.vjbe.net"><img class="video-player" src="https://bell-1990.vjbe.net/poster.jpg" alt="John Bell giving his talk at CERN" width="640" height="360"></a>
+        <div class="video-card-body">
+            <h2 class="video-card-title"><a href="https://bell-1990.vjbe.net">John Bell: Indeterminism and nonlocality</a></h2>
+            <p class="video-card-meta">22 January 1990 · CERN</p>
+            <p class="video-card-desc">A recording of Bell's talk, with English captions I made from the published transcript and checked against the audio. Recording © Center for Quantum Philosophy.</p>
+        </div>
+    </div>
+</div>
+<?php endif; ?>
+
 <?php if (!$shown): ?>
 <p class="clip-empty">No videos yet.</p>
 <?php endif; ?>

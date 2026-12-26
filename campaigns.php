@@ -18,7 +18,7 @@ include "partials/header.php";
         <p>Pushing for better public transport in Plovdiv, starting with open timetables and bus GPS data.</p>
     </a>
     <a class="project-tile" href="/woo-request">
-        <h2>Woo Request</h2>
+        <h2>How much is the UU paying for its ChatGPT Wrapper?</h2>
         <p>A freedom-of-information request asking Utrecht University what it pays for the AI models behind UU AI-Chat.</p>
     </a>
 </section>
