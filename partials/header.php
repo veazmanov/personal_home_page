@@ -35,6 +35,7 @@ $title = $title ?? "Victor Azmanov";
     <link rel="stylesheet" href="/style.css?v=<?= filemtime(__DIR__ . '/../style.css') ?>">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="alternate" type="application/rss+xml" title="Victor Azmanov" href="/feed">
     <link rel="me" href="https://orcid.org/0009-0005-2574-3948">
 </head>
 

@@ -1,7 +1,9 @@
 <?php
 require __DIR__ . '/lib/videos.php';
 
-$videos = load_videos();
+$all = load_videos();
+$videos = array_filter($all, fn($v) => empty($v['page']));
+$captioned = array_filter($all, fn($v) => !empty($v['page']));
 
 $tag = $_GET['tag'] ?? '';
 $tagCounts = [];
@@ -53,17 +55,21 @@ include "partials/header.php";
     <?php endforeach; ?>
 </div>
 
-<?php if ($tag === ''): ?>
+<?php if ($tag === '' && $captioned): ?>
 <div class="video-feed">
     <h2 style="margin: 0">Captioned by me</h2>
-    <div class="video-card" id="bell-1990">
-        <a href="https://bell-1990.vjbe.net"><img class="video-player" src="https://bell-1990.vjbe.net/poster.jpg" alt="John Bell giving his talk at CERN" width="640" height="360"></a>
+    <?php foreach ($captioned as $v): ?>
+    <div class="video-card" id="<?= h($v['slug']) ?>">
+        <a href="<?= h($v['page']) ?>"><img class="video-player" src="<?= h($v['poster'] ?? '') ?>" alt="<?= h($v['poster_alt'] ?? $v['title']) ?>" width="640" height="360"></a>
         <div class="video-card-body">
-            <h2 class="video-card-title"><a href="https://bell-1990.vjbe.net">John Bell: Indeterminism and nonlocality</a></h2>
-            <p class="video-card-meta">22 January 1990 · CERN</p>
-            <p class="video-card-desc">A recording of Bell's talk, with English captions I made from the published transcript and checked against the audio. Recording © Center for Quantum Philosophy.</p>
+            <h2 class="video-card-title"><a href="<?= h($v['page']) ?>"><?= h($v['title']) ?></a></h2>
+            <p class="video-card-meta"><?= video_meta($v) ?></p>
+            <?php if (!empty($v['description'])): ?>
+                <p class="video-card-desc"><?= $v['description'] ?></p>
+            <?php endif; ?>
         </div>
     </div>
+    <?php endforeach; ?>
 </div>
 <?php endif; ?>
 

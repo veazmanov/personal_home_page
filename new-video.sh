@@ -63,11 +63,12 @@ fi
 
 # --- Build the entry (empty fields are dropped) ---
 entry=$(jq -n \
-    --arg title "$title" --arg date "$date" --arg src "$src" \
+    --arg title "$title" --arg date "$date" --arg added "$(date +%Y-%m-%d)" --arg src "$src" \
     --arg tags "$tags" --arg note "$note" --arg description "$description" --arg slides "$slides" '
     {
         title: $title,
         date: $date,
+        added: $added,
         tags: ($tags | split(",") | map(gsub("^\\s+|\\s+$"; "") | ascii_downcase) | map(select(. != ""))),
         note: $note,
         description: $description,

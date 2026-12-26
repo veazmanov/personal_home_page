@@ -3,8 +3,12 @@
 //
 // Fields:
 //   title        (required)
-//   src          URL of the video file (required unless youtube is set)
+//   src          URL of the video file (required unless youtube or page is set)
 //   youtube      YouTube video ID, embedded when there is no src
+//   page         URL of the video's own site. Shown with its poster under
+//                "Captioned by me" instead of being played here
+//   poster       image URL, poster_alt its description (only with page)
+//   added        "YYYY-MM-DD" it went online here, if not date (used by the RSS feed)
 //   date         "YYYY-MM-DD", "YYYY-MM" or "YYYY" — newest first
 //   tags         ["talk", ...]
 //   note         short line shown next to the date (HTML allowed)
@@ -20,7 +24,7 @@ function load_videos(): array
     $videos = [];
     foreach (glob(__DIR__ . '/../data/videos/*.json') as $file) {
         $v = json_decode(file_get_contents($file), true);
-        if (!is_array($v) || empty($v['title']) || (empty($v['src']) && empty($v['youtube']))) {
+        if (!is_array($v) || empty($v['title']) || (empty($v['src']) && empty($v['youtube']) && empty($v['page']))) {
             continue; // skip broken files rather than break the page
         }
         $v['slug'] = basename($file, '.json');

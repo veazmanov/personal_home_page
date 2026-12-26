@@ -15,6 +15,12 @@ if (!$v) {
     exit;
 }
 
+// Videos with their own site don't have a page here
+if (!empty($v['page'])) {
+    header('Location: ' . $v['page']);
+    exit;
+}
+
 $title = $v['title'];
 $description = "Watch “{$v['title']}”, a video by Victor Azmanov.";
 $canonicalPath = '/' . video_url($v['slug']);
