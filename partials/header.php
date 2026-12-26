@@ -25,6 +25,13 @@ $title = $title ?? "Victor Azmanov";
     <meta name="twitter:card" content="summary_large_image">
 <?php endif; ?>
 
+    <script>
+        // Apply a saved light/dark choice before the page is drawn (see footer.php)
+        try {
+            const saved = localStorage.getItem('theme');
+            if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+        } catch {}
+    </script>
     <link rel="stylesheet" href="/style.css?v=<?= filemtime(__DIR__ . '/../style.css') ?>">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">

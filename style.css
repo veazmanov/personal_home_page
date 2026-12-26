@@ -10,9 +10,10 @@
     color-scheme: light dark;
 }
 
-/* Follows the visitor's system setting */
+/* Dark mode follows the system setting, unless the footer switch has set
+   data-theme on <html>. Keep the two lists of colours below the same. */
 @media (prefers-color-scheme: dark) {
-    :root {
+    :root:not([data-theme="light"]) {
         --background: #181818;
         --text: #e6e6e6;
         --muted: #a3a3a3;
@@ -21,6 +22,22 @@
         --hover: #5a5a5a;
         --underline: #5a5a5a;
     }
+}
+
+:root[data-theme="dark"] {
+    --background: #181818;
+    --text: #e6e6e6;
+    --muted: #a3a3a3;
+    --border: #343434;
+    --card: #212121;
+    --hover: #5a5a5a;
+    --underline: #5a5a5a;
+
+    color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+    color-scheme: light;
 }
 
 
@@ -224,6 +241,19 @@ footer {
 
     color: var(--muted);
     font-size: 0.85rem;
+}
+
+.theme-switch button {
+    padding: 0;
+
+    background: none;
+    border: 0;
+
+    color: inherit;
+    font: inherit;
+    text-decoration: underline;
+
+    cursor: pointer;
 }
 
 
