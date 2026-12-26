@@ -49,6 +49,10 @@ include "partials/header.php";
         <h2>Tufte CSS</h2>
         <p>Fork of Tufte CSS: style your webpage like Edward Tufte's handouts.</p>
     </a>
+    <a class="project-tile" href="https://github.com/veazmanov/personal_home_page">
+        <h2>This Website</h2>
+        <p>The source code of vjbe.net, on GitHub.</p>
+    </a>
 </section>
 <?php include "partials/footer.php"; ?>
 
