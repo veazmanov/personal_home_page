@@ -8,6 +8,11 @@ include "partials/header.php";
 <p><em>Things I am playing with at the moment. Last updated December 2026.</em></p>
 
 <ul class="bare-links">
+    <li>Captioned John Bell's 1990 CERN talk, <em>Indeterminism and nonlocality</em>:
+        <ul>
+            <li><a href="https://bell-1990.vjbe.net/">https://bell-1990.vjbe.net/</a></li>
+        </ul>
+    </li>
     <li>Launched Ibid, the HPS chatbot:
         <ul>
             <li><a href="https://ibid.vjbe.net/">https://ibid.vjbe.net/</a></li>
