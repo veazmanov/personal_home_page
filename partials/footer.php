@@ -24,13 +24,13 @@
             const next = current() === 'dark' ? 'light' : 'dark';
             // Back to matching the system? Then forget the choice and follow it again.
             const follow = next === systemTheme();
-            if (follow) delete root.dataset.theme; else root.dataset.theme = next;
-            try {
-                if (follow) localStorage.removeItem('theme'); else localStorage.setItem('theme', next);
-            } catch {}
+            theme.set(follow ? null : next);
+            theme.apply();
             label();
         });
         system.addEventListener('change', label);
+        // Back button: the choice may have changed on another page
+        addEventListener('pageshow', () => { theme.apply(); label(); });
 
         label();
         wrap.hidden = false;

@@ -26,11 +26,27 @@ $title = $title ?? "Victor Azmanov";
 <?php endif; ?>
 
     <script>
-        // Apply a saved light/dark choice before the page is drawn (see footer.php)
-        try {
-            const saved = localStorage.getItem('theme');
-            if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+        // The light/dark choice (see footer.php) is a cookie shared by all of vjbe.net:
+        // essays.vjbe.net, writing.vjbe.net and the Tufte CSS theme.js use the same one.
+        // No cookie means: follow the system.
+        const theme = {
+            get: () => (document.cookie.match(/(?:^|; )tufte-theme=(light|dark)/) || [])[1],
+            set(value) {
+                const domain = /(^|\.)vjbe\.net$/.test(location.hostname) ? '; domain=vjbe.net' : '';
+                document.cookie = `tufte-theme=${value ?? ''}; path=/; max-age=${value ? 31536000 : 0}; SameSite=Lax${domain}`;
+            },
+            apply() {
+                const value = theme.get();
+                if (value) document.documentElement.dataset.theme = value;
+                else delete document.documentElement.dataset.theme;
+            },
+        };
+        try { // choices made before the cookie was used
+            const old = localStorage.getItem('theme');
+            if (old && !theme.get()) theme.set(old);
+            localStorage.removeItem('theme');
         } catch {}
+        theme.apply();
     </script>
     <link rel="stylesheet" href="/style.css?v=<?= filemtime(__DIR__ . '/../style.css') ?>">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
