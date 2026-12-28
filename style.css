@@ -715,3 +715,76 @@ article a:not(.home-tile):not(.project-tile):hover {
 .bare-links a {
     overflow-wrap: anywhere;
 }
+
+
+/* =========================
+   Search (search.php; results reuse the clippings styles)
+========================= */
+
+.search-form {
+    display: flex;
+    gap: 0.5rem;
+    max-width: 32rem;
+    margin-bottom: 1rem;
+}
+
+.search-form input,
+.search-form button {
+    padding: 0.45rem 0.9rem;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    color: var(--text);
+    font: inherit;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-form button {
+    cursor: pointer;
+}
+
+.search-form input:hover,
+.search-form button:hover {
+    border-color: var(--hover);
+}
+
+.search-hits {
+    list-style: none;
+    padding: 0;
+    margin: 0.35rem 0 0 3.8rem;
+
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+}
+
+.search-hits li {
+    margin-bottom: 0.35rem;
+}
+
+.search-hits mark {
+    background: none;
+    color: inherit;
+    font-weight: 700;
+}
+
+.search-more summary {
+    margin-left: 3.8rem;
+
+    color: var(--muted);
+    font-size: 0.85rem;
+
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .search-hits,
+    .search-more summary {
+        margin-left: 0;
+    }
+}

@@ -8,6 +8,7 @@
 //   page         URL of the video's own site. Shown with its poster under
 //                "Captioned by me" instead of being played here
 //   poster       image URL, poster_alt its description (only with page)
+//   captions     URL of an .srt or .vtt file, to make what is said searchable
 //   added        "YYYY-MM-DD" it went online here, if not date (used by the RSS feed)
 //   date         "YYYY-MM-DD", "YYYY-MM" or "YYYY" — newest first
 //   tags         ["talk", ...]

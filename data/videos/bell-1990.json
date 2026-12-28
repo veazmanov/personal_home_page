@@ -5,6 +5,8 @@
   "note": "CERN",
   "description": "A recording of Bell's talk, with English captions I made from the published transcript and checked against the audio. Recording © Center for Quantum Philosophy.",
   "page": "https://bell-1990.vjbe.net",
+  "src": "https://bell-1990.vjbe.net/bell-1990-captioned.mp4",
+  "captions": "https://bell-1990.vjbe.net/bell-1990.srt",
   "poster": "https://bell-1990.vjbe.net/poster.jpg",
   "poster_alt": "John Bell giving his talk at CERN"
 }

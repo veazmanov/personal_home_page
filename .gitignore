@@ -1,3 +1,5 @@
 
 TODO
 deploy.sh
+.search-cache/
+data/search-index.json
