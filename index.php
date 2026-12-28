@@ -5,6 +5,7 @@ $showSiteHeader = true;
 include "partials/header.php";
 ?>
 <div class="top-links">
+    <a href="search" class="top-contact-link"><span aria-hidden="true">🔍</span> Search</a>
     <a href="contact" class="top-contact-link"><span aria-hidden="true">✉️</span> Contact</a>
 </div>
 <section class="home-grid">
