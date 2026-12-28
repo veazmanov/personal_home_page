@@ -18,8 +18,8 @@ include "partials/header.php";
         <p>Short essays and opinion pieces.</p>
     </a>
     <a class="project-tile" href="writing">
-        <h2>PDFs of Essays</h2>
-        <p>History of science, mathematics.</p>
+        <h2>Academic Writing</h2>
+        <p>Essays for school: history of science, mathematics.</p>
     </a>
 </section>
 
