@@ -193,6 +193,12 @@ dd {
 }
 
 
+.home-tile[href="code"] h2 {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: 1.05rem;
+    line-height: 1.76rem; /* as tall as the other titles */
+}
+
 .home-tile p {
     margin: 0;
 
