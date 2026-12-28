@@ -7,8 +7,10 @@
 //   - data/videos/*.json, with the transcript if a video has "captions"
 //   - data/clippings.json
 //   - the PDFs listed in data/search-pdfs.json, and no others
+//   - the web versions of papers that writing.vjbe.net/academic links to, so
+//     deploy the essays before this site
 //
-// PDFs and captions are kept in .search-cache/ and only downloaded again when
+// PDFs, captions and papers are kept in .search-cache/ and only downloaded again when
 // they change. Needs pdftotext (brew install poppler). If anything goes wrong
 // the old index stays as it was.
 
@@ -103,6 +105,43 @@ function caption_parts(string $url, string $video): array
     return $parts;
 }
 
+// A paper on writing.vjbe.net/academic, by paragraph, with links to its sections
+function paper(string $url): array
+{
+    $page = Dom\HTMLDocument::createFromString(file_get_contents(download($url)), LIBXML_NOERROR);
+    $article = $page->querySelector('article') ?? fail("no <article> in $url");
+    $meta = fn($name) => $page->querySelector("meta[name=\"$name\"], meta[property=\"$name\"]")?->getAttribute('content') ?? '';
+
+    $parts = [];
+    foreach ($article->querySelectorAll('section') as $section) {
+        $h2 = $section->querySelector('h2');
+        if ($h2?->id === 'contents' || $section->querySelector('.byline')) continue;
+        $label = $h2 ? search_clean($h2->textContent) : '';
+        if (mb_strlen($label) > 45) $label = preg_replace('/[\s,:;]+\S*$/u', '', mb_substr($label, 0, 45)) . '…';
+        $extra = $label === '' ? [] : ['l' => $label, 'u' => $url . ($h2->id ? "#{$h2->id}" : '')];
+        $h2?->remove();
+
+        // Notes are in the middle of sentences: take them out and put them after the text
+        $notes = [];
+        foreach ($section->querySelectorAll('.sidenote, .marginnote') as $note) {
+            $notes[] = $note->innerHTML;
+            $note->remove();
+        }
+        $html = preg_replace('/\s+/', ' ', $section->innerHTML);
+        $blocks = preg_split('#</?(?:p|h\d|ul|ol|li|dl|dt|dd|div|figure|figcaption|blockquote|table|tr|br)\b[^>]*>#', $html);
+        foreach (array_merge($blocks, $notes) as $block) {
+            $text = preg_replace('/\S+@\S+\.\w+/', '', text_of($block)); // no e-mail addresses
+            if (preg_match('/\p{L}/u', $text)) $parts[] = part($text, $extra);
+        }
+    }
+    if (!$parts) fail("no text found in $url");
+
+    return [
+        'type' => 'Paper', 'title' => $meta('og:title') ?: $page->title, 'url' => $url,
+        'date' => $meta('article:published_time'), 'meta' => '', 'about' => $meta('description'), 'parts' => $parts,
+    ];
+}
+
 $docs = [];
 $pdfs = json_decode(file_get_contents('data/search-pdfs.json'), true) ?? fail('data/search-pdfs.json is not valid JSON');
 $listed = array_column($pdfs, 'url');
@@ -159,6 +198,11 @@ foreach ($pdfs as $p) {
         'date' => $p['date'], 'meta' => '', 'about' => '', 'parts' => pdf_parts($p['url']),
     ];
 }
+
+$list = file_get_contents(download('https://writing.vjbe.net/academic'));
+preg_match_all('#href="(https://writing\.vjbe\.net/academic/[\w-]+/)"#', $list, $m);
+if (!$m[1]) fail('no papers found on writing.vjbe.net/academic');
+foreach (array_unique($m[1]) as $url) $docs[] = paper($url);
 
 foreach (json_decode(file_get_contents('data/clippings.json'), true) ?? fail('data/clippings.json is not valid JSON') as $c) {
     $host = preg_replace('/^www\./', '', parse_url($c['url'], PHP_URL_HOST) ?? '');

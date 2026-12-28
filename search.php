@@ -12,7 +12,7 @@ $results = search($docs ?? [], $terms);
 if ($q !== '') header('X-Robots-Tag: noindex'); // keep result pages out of search engines
 
 $title = $q !== '' ? "Search: $q" : "Search";
-$description = "Search the pages, slides, documents, videos and web clippings on vjbe.net.";
+$description = "Search the pages, papers, slides, documents, videos and web clippings on vjbe.net.";
 include "partials/header.php";
 
 function search_hit(array $part, array $terms): string
@@ -33,7 +33,7 @@ function search_hit(array $part, array $terms): string
 <?php if ($docs === null): ?>
 <p class="clip-empty">Search isn't working at the moment.</p>
 <?php elseif ($q === ''): ?>
-<p class="clip-empty">Searches the pages here, my slides and other PDFs, video descriptions and transcripts, and web clippings. Use "quotation marks" for an exact phrase.</p>
+<p class="clip-empty">Searches the pages here, my academic writing, slides and other PDFs, video descriptions and transcripts, and web clippings. Use "quotation marks" for an exact phrase.</p>
 <?php else: ?>
 <p class="clip-empty"><?= $results ? count($results) . (count($results) === 1 ? ' result' : ' results') : 'Nothing found. Try fewer or shorter words.' ?></p>
 
