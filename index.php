@@ -2,6 +2,7 @@
 $title = "Victor Azmanov";
 $description = "The personal home page of Victor Azmanov: writing, slides, videos, web apps, campaigns and web clippings.";
 $showSiteHeader = true;
+$intro = 'I study the <a href="https://essays.vjbe.net">history and philosophy of science</a> in Utrecht. I also <a href="https://lib.vjbe.net">transcribe old texts</a>, build <a href="code">small web apps</a>, and write to municipalities <a href="https://azmanov.net/plovdiv-buses">about buses</a>.';
 include "partials/header.php";
 ?>
 <div class="top-links">

@@ -313,6 +313,13 @@ footer {
     font-weight: 500;
 }
 
+.site-intro {
+    max-width: 30rem;
+    margin: 0.6rem 0 0;
+    color: var(--muted);
+    text-wrap: balance;
+}
+
 .site-header-name {
     text-decoration: none;
 }
