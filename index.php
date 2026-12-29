@@ -13,7 +13,7 @@ include "partials/header.php";
 <div class="home-links">
     <a class="home-tile" href="now">
         <h2>Now</h2>
-        <p>What I'm doing at the moment.</p>
+        <p>A timeline of my projects, courses and campaigns.</p>
     </a>
     <a class="home-tile" href="text">
         <h2>Text</h2>
