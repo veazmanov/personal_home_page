@@ -10,11 +10,11 @@ include "partials/header.php";
 
 <section class="project-grid">
     <a class="project-tile" href="writing">
-        <h2>Academic Writing</h2>
+        <h2>Academic Writing <span aria-hidden="true">🎓</span></h2>
         <p>Essays for school: history of science, mathematics.</p>
     </a>
     <a class="project-tile" href="https://blog.azmanov.net/">
-        <h2>Blog</h2>
+        <h2>Blog <span aria-hidden="true">✍️</span></h2>
         <p>Short essays, opinion pieces and talk write-ups.</p>
     </a>
 </section>

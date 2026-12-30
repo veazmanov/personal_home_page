@@ -10,7 +10,7 @@ include "partials/header.php";
 
 <section class="project-grid">
     <a class="project-tile" href="https://agoodidea.vjbe.net">
-        <h2>A Good ID(ea)</h2>
+        <h2>A Good ID(ea) <span aria-hidden="true">🪪</span></h2>
         <p>Campaign to re-introduce a physical student card at the UU.</p>
     </a>
     <a class="project-tile" href="/plovdiv-buses">
@@ -18,7 +18,7 @@ include "partials/header.php";
         <p>Pushing for better public transport in Plovdiv, starting with open timetables and bus GPS data.</p>
     </a>
     <a class="project-tile" href="/woo-request">
-        <h2>How much is the UU paying for its ChatGPT Wrapper?</h2>
+        <h2>How much is the UU paying for its ChatGPT Wrapper? <span aria-hidden="true">💸</span></h2>
         <p>A freedom-of-information request asking Utrecht University what it pays for the AI models behind UU AI-Chat.</p>
     </a>
 </section>
