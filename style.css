@@ -154,7 +154,7 @@ dd {
     display: block;
 
     padding: 1rem;
-    padding-right: 2.5rem;
+    padding-right: 3.25rem;
 
     background: var(--card);
 
@@ -203,6 +203,13 @@ dd {
     color: var(--muted);
 }
 
+/* Emoji in the tile's top right corner; the external link arrow sits below it */
+.tile-emoji {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
 .home-tile p {
     margin: 0;
 
@@ -221,7 +228,7 @@ dd {
     position: absolute;
 
     right: 1rem;
-    top: 1rem;
+    bottom: 0.75rem;
 
     font-size: 1rem;
     color: var(--muted);
@@ -467,7 +474,7 @@ article a:not(.home-tile):not(.project-tile):hover {
     position: relative;
     display: block;
     padding: 1rem;
-    padding-right: 2.5rem;
+    padding-right: 3.25rem;
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -497,7 +504,7 @@ article a:not(.home-tile):not(.project-tile):hover {
     content: "↗";
     position: absolute;
     right: 1rem;
-    top: 1rem;
+    bottom: 0.75rem;
     font-size: 1rem;
     color: var(--muted);
     transition: transform 0.15s ease;

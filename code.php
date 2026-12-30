@@ -22,47 +22,47 @@ include "partials/header.php";
 
 <section class="project-grid">
     <a class="project-tile" href="https://timeline.app.vjbe.net/">
-        <h2>Timeline <span aria-hidden="true">⏳</span></h2>
+        <h2>Timeline <span class="tile-emoji" aria-hidden="true">⏳</span></h2>
         <p>Map a person’s life, letters, and publications.</p>
     </a>
     <a class="project-tile" href="https://pennypost.vjbe.net">
-        <h2>Penny Post <span aria-hidden="true">📮</span></h2>
+        <h2>Penny Post <span class="tile-emoji" aria-hidden="true">📮</span></h2>
         <p>Write letters.</p>
     </a>
     <a class="project-tile" href="https://bookmarks.vjbe.net">
-        <h2>Bookmarks <span aria-hidden="true">🔖</span></h2>
+        <h2>Bookmarks <span class="tile-emoji" aria-hidden="true">🔖</span></h2>
         <p>Save bookmarks</p>
     </a>
     <a class="project-tile" href="https://lib.vjbe.net">
-        <h2>Plain Old Text <span aria-hidden="true">📜</span></h2>
+        <h2>Plain Old Text <span class="tile-emoji" aria-hidden="true">📜</span></h2>
         <p>Plain text descriptions of historic sources.</p>
     </a>
     <a class="project-tile" href="https://on2.vjbe.net">
-        <h2>On2 Salsa Practice <span aria-hidden="true">💃</span></h2>
+        <h2>On2 Salsa Practice <span class="tile-emoji" aria-hidden="true">💃</span></h2>
         <p>Practice on-2 salsa</p>
     </a>
     <a class="project-tile" href="https://invertlogarithmicpowerseries-btifvhzwbwwcgt6zvpw8r2.streamlit.app/">
-        <h2>Inverting Power Series <span aria-hidden="true">🧮</span></h2>
+        <h2>Inverting Power Series <span class="tile-emoji" aria-hidden="true">🧮</span></h2>
         <p>A Streamlit app for inverting the power series of ln(1+x).</p>
     </a>
     <a class="project-tile" href="https://recipes.vjbe.net">
-        <h2>Victor's Recipes <span aria-hidden="true">🍲</span></h2>
+        <h2>Victor's Recipes <span class="tile-emoji" aria-hidden="true">🍲</span></h2>
         <p>Simple recipes</p>
     </a>
     <a class="project-tile" href="https://ahmed-awad-photo.vjbe.net/">
-        <h2>Ahmed Abu Awad's Photo Portfolio <span aria-hidden="true">📷</span></h2>
+        <h2>Ahmed Abu Awad's Photo Portfolio <span class="tile-emoji" aria-hidden="true">📷</span></h2>
         <p>A photography portfolio site.</p>
     </a>
     <a class="project-tile" href="https://azmanov.vjbe.net/">
-        <h2>Azmanov Sculptures <span aria-hidden="true">🗿</span></h2>
+        <h2>Azmanov Sculptures <span class="tile-emoji" aria-hidden="true">🗿</span></h2>
         <p>My grandfather's personal website for his sculptures. Maintained backup of azmanov.com.</p>
     </a>
     <a class="project-tile" href="https://github.com/veazmanov/tufte-css">
-        <h2>Tufte CSS <span aria-hidden="true">📊</span></h2>
+        <h2>Tufte CSS <span class="tile-emoji" aria-hidden="true">📊</span></h2>
         <p>Fork of Tufte CSS: style your webpage like Edward Tufte's handouts.</p>
     </a>
     <a class="project-tile" href="https://github.com/veazmanov/personal_home_page">
-        <h2>This Website <span aria-hidden="true">🏠</span></h2>
+        <h2>This Website <span class="tile-emoji" aria-hidden="true">🏠</span></h2>
         <p>The source code of azmanov.net, on GitHub.</p>
     </a>
 </section>
