@@ -9,7 +9,7 @@ include "partials/header.php";
 
 <p>Pushing for better public transport in Plovdiv, starting with open timetables and bus GPS data.</p>
 
-<p><strong>Status, December 2026:</strong> I don't have time to take this further at the moment. If you would like to pick it up, see the <a href="#next-steps">next steps</a>.</p>
+<p><strong>Status, December 2026:</strong> this is paused for January. I plan to continue in February 2027, starting with a new request for the live bus data. The plan is under <a href="#next-steps">next steps</a>, and help is welcome.</p>
 
 <h2>Contents</h2>
 
@@ -19,7 +19,7 @@ include "partials/header.php";
     <li><a href="#ask">What I am asking for</a></li>
     <li><a href="#map">The map</a></li>
     <li><a href="#request">The freedom-of-information request</a></li>
-    <li><a href="#next-steps">Next steps, if you want to pick this up</a></li>
+    <li><a href="#next-steps">Next steps</a></li>
 </ul>
 
 <h2 id="why">Why this matters</h2>
@@ -119,9 +119,9 @@ include "partials/header.php";
     </li>
 </ul>
 
-<h2 id="next-steps">Next steps, if you want to pick this up</h2>
+<h2 id="next-steps">Next steps</h2>
 
-<p>I have not done any of these yet. You don't need my permission to start, but <a href="contact">let me know</a> if you do, so that nobody does the same work twice.</p>
+<p>I have not done any of these yet, and plan to start in February 2027. If you want to do one sooner, you don't need my permission, but <a href="contact">let me know</a> if you do, so that nobody does the same work twice.</p>
 
 <ol>
     <li><strong>Ask for the live data under Article 41а¹.</strong> This is the most important step. The <a href="#request-text">request text</a> below includes it.</li>
