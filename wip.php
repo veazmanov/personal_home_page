@@ -19,10 +19,6 @@ include "partials/header.php";
         <h2>On2 Salsa Practice <span class="tile-emoji" aria-hidden="true">💃</span></h2>
         <p>A random move-caller for practicing On2 salsa shines.</p>
     </a>
-    <a class="project-tile" href="https://invertlogarithmicpowerseries-btifvhzwbwwcgt6zvpw8r2.streamlit.app/">
-        <h2>Inverting Power Series <span class="tile-emoji" aria-hidden="true">🧮</span></h2>
-        <p>A Streamlit app for inverting the power series of ln(1+x).</p>
-    </a>
 </section>
 
 <h2 class="project-section-heading">Other</h2>
