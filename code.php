@@ -41,9 +41,9 @@ include "partials/header.php";
         <h2>On2 Salsa Practice <span class="tile-emoji" aria-hidden="true">💃</span></h2>
         <p>Practice on-2 salsa</p>
     </a>
-    <a class="project-tile" href="https://invertlogarithmicpowerseries-btifvhzwbwwcgt6zvpw8r2.streamlit.app/">
-        <h2>Inverting Power Series <span class="tile-emoji" aria-hidden="true">🧮</span></h2>
-        <p>A Streamlit app for inverting the power series of ln(1+x).</p>
+    <a class="project-tile" href="https://github.com/veazmanov/grandma-phone">
+        <h2>Grandma Phone <span class="tile-emoji" aria-hidden="true">👵</span></h2>
+        <p>Turn an Android phone into a one-button audiobook player.</p>
     </a>
     <a class="project-tile" href="https://recipes.vjbe.net">
         <h2>Victor's Recipes <span class="tile-emoji" aria-hidden="true">🍲</span></h2>
