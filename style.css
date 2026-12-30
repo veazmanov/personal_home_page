@@ -832,20 +832,59 @@ article a:not(.home-tile):not(.project-tile):hover {
     font-size: 0.8rem;
 }
 
-.code-figure {
-    max-width: 640px;
-    margin: 1.5rem auto;
+/* Code page opening: drawing on the left, quote on the right */
+.code-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 2.5rem;
+    margin: 1.5rem 0 2.5rem;
+}
+
+.code-figure,
+.code-quote {
+    margin: 0;
+}
+
+.code-figure a {
+    display: block;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
 }
 
 .code-figure img {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 10px;
 }
 
 .code-figure figcaption {
     margin-top: 0.5rem;
+}
+
+.code-quote p {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-style: italic;
+    line-height: 1.15;
+}
+
+.code-quote footer {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+    .code-intro {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
 }
 
 /* Links shown as their own URL; let long ones wrap on narrow screens */
