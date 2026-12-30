@@ -14,7 +14,7 @@ include "partials/header.php";
         <p>Campaign to re-introduce a physical student card at the UU.</p>
     </a>
     <a class="project-tile" href="/plovdiv-buses">
-        <h2>Plovdiv Transit</h2>
+        <h2>Plovdiv Transit <span aria-hidden="true">🚌</span></h2>
         <p>Pushing for better public transport in Plovdiv, starting with open timetables and bus GPS data.</p>
     </a>
     <a class="project-tile" href="/woo-request">

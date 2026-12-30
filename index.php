@@ -28,7 +28,7 @@ include "partials/header.php";
         <p>Educational videos & animations.</p>
     </a>
     <a class="home-tile" href="code">
-        <h2><code>code</code></h2>
+        <h2><code>code <span class="code-brackets" aria-hidden="true">&lt;/&gt;</span></code></h2>
         <p>Web apps & experiments.</p>
     </a>
     <a class="home-tile" href="campaigns">

@@ -199,6 +199,10 @@ dd {
     line-height: 1.76rem; /* as tall as the other titles */
 }
 
+.code-brackets {
+    color: var(--muted);
+}
+
 .home-tile p {
     margin: 0;
 
