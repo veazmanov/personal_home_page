@@ -41,6 +41,19 @@ include "partials/header.php";
     <li>Confirmation that it sends live data to Google over a private connection, but has no public live feed.</li>
 </ul>
 
+<h3>What the timetables show</h3>
+
+<p><strong>Plovdiv's buses stop early.</strong> Campaigners want them to <a href="https://plovdivzahorata.org/trasnportniqt-paradoks-na-plovdiv/">run until 23:00</a>. I checked the city's own timetable for a normal weekday, Monday 14 December 2026:</p>
+
+<ul>
+    <li>The last bus on the whole network sets off at 22:55, on line 21.</li>
+    <li>On 22 of the 29 lines, the last bus sets off before 22:00.</li>
+    <li>On seven lines (15, 24, 25, 36, 93, 99 and 113), it sets off before 21:00.</li>
+    <li>Line 15 finishes first, at 20:07.</li>
+</ul>
+
+<p>These are planned departures from the first stop. They don't show whether the buses actually ran, which is why the GPS data matters.</p>
+
 <h3>What is still missing</h3>
 
 <ul>
