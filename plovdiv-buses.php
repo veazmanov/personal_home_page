@@ -38,7 +38,11 @@ include "partials/header.php";
 <ul>
     <li>Timetables for 29 bus lines and the locations of 489 stops, in the standard GTFS format, covering 9 December 2026 to 7 June 2027.</li>
     <li>Confirmation that the city collects the position, speed and direction of its buses in real time.</li>
-    <li>Confirmation that it sends live data to Google over a private connection, but has no public live feed.</li>
+    <li>Confirmation that it sends live data to Google over a private connection, but has no public live feed. From the decision:
+        <blockquote lang="bg">
+            <p>„Общината не разполага с публичен набор от динамични данни и не поддържа публично достъпен приложно-програмен интерфейс (API) за свободен достъп на неограничен кръг лица. В рамките на съществуващата интеграция с Google Transit динамичните данни за движението се предават единствено като директен, защитен и автентикиран криптиран поток към съответния конкретен сървър без публичен интернет адрес.“</p>
+        </blockquote>
+    </li>
 </ul>
 
 <h3>What the timetables show</h3>
