@@ -45,7 +45,17 @@ include "partials/header.php";
 
 <h2 id="ask">What I am asking for</h2>
 
-<p>The city already shares live bus data with Google. It should publish that data openly, so that anyone can build on it.</p>
+<p><strong>The city already sends live bus data to Google. It should make that data public, and the law appears to require it.</strong></p>
+
+<p>Article 41а1 of Bulgaria's Access to Public Information Act (ЗДОИ) says that public bodies must provide "dynamic data", which includes real-time data, for reuse:</p>
+
+<blockquote lang="bg">
+    <p>„Организациите от обществения сектор предоставят динамични данни за повторно използване с помощта на подходящи приложно-програмни интерфейси (API) непосредствено след придобиването на данните, а когато е приложимо - под формата на информационен масив за изтегляне.“</p>
+</blockquote>
+
+<p>In short: through an API, immediately after the data is collected. If that would take a disproportionate effort, the law allows a delay or temporary technical limits. The municipality's decision says it has no public API, but it does not mention this article or claim that exception.</p>
+
+<p>I am not a lawyer, and I read the law in a <a href="https://devnya-rs.justice.bg/upload/116416/zdoi.pdf">copy published by a Bulgarian court</a>. Have a lawyer check it before relying on it.</p>
 
 <h2 id="map">The map</h2>
 
@@ -64,7 +74,11 @@ include "partials/header.php";
 <h3>What I received</h3>
 
 <ul>
-    <li>Timetables for 29 bus lines and the locations of 489 stops, in the standard GTFS format, covering 9 December 2026 to 7 June 2027.</li>
+    <li>Timetables for 29 bus lines and the locations of 489 stops, in the standard GTFS format, covering 9 December 2026 to 7 June 2027.
+        <ul>
+            <li><a href="https://drive.vjbe.net/2026-12-09-plovdiv-gtfs.zip">Download the timetable data</a> (GTFS, 135 MB). Source: Община Пловдив, as of 9 December 2026.</li>
+        </ul>
+    </li>
     <li>Confirmation that the city collects the position, speed and direction of its buses in real time.</li>
     <li>Confirmation that it sends live data to Google over a private connection, but has no public live feed. From the decision:
         <blockquote lang="bg">
@@ -72,6 +86,8 @@ include "partials/header.php";
         </blockquote>
     </li>
 </ul>
+
+<p>The routes and most departure times were already public: the city publishes <a href="https://www.plovdiv.bg/item/transport/mass-public-transport/">a PDF for each line</a>. What the release adds is a time for every stop, in one file that software can read.</p>
 
 <h3>What is still missing</h3>
 
@@ -97,6 +113,7 @@ include "partials/header.php";
     </li>
     <li>11 December 2026: Decision issued through the national platform, granting most of the request.
         <ul>
+            <li><a href="https://drive.vjbe.net/2026-12-11-plovdiv-decision-redacted.pdf">https://drive.vjbe.net/2026-12-11-plovdiv-decision-redacted.pdf</a></li>
             <li><a href="https://pitay.government.bg/application/22771/view">https://pitay.government.bg/application/22771/view</a></li>
         </ul>
     </li>
@@ -107,10 +124,11 @@ include "partials/header.php";
 <p>I have not done any of these yet. You don't need my permission to start, but <a href="contact">let me know</a> if you do, so that nobody does the same work twice.</p>
 
 <ol>
+    <li><strong>Ask for the live data under Article 41а1.</strong> This is the most important step. The <a href="#request-text">request text</a> below includes it.</li>
     <li><strong>Request a small sample of GPS records.</strong> The municipality refused a full month for the whole network, but said its system can produce reports for a single vehicle, trip or date. Ask for one line on one day. There is a <a href="#request-text">text you can use</a> below.</li>
     <li><strong>Ask on what terms live data goes to Google.</strong> The same text asks for the agreement, the technical documentation, and whether anyone else receives the data.</li>
     <li><strong>Ask for the missing letter.</strong> It is no. 8861-1 of 9 December 2026, from the municipal transport enterprise (ОП „Организация и контрол на транспорта“). Quote my request, no. 26ДОИ-254/17.11.2026.</li>
-    <li><strong>Settle the reuse terms.</strong> The decision does not say under what licence the timetable data can be republished. Ask for an open licence, and for a permanent link to the latest version.</li>
+    <li><strong>Ask for a permanent link to the timetables.</strong> The decision says the data is updated daily for Google. Ask the city to publish the same file at a fixed web address, and to confirm the reuse terms. The decision sets no conditions.</li>
     <li><strong>Read the bus contract.</strong> The municipality says it is public at <a href="https://app.eop.bg/today/544808">app.eop.bg/today/544808</a>. Look for what it says about GPS tracking and who may use the data.</li>
     <li><strong>Check the national access point.</strong> The municipality says it has submitted its timetable data there. I have not verified this.</li>
 </ol>
@@ -124,13 +142,13 @@ include "partials/header.php";
     <li>Check quickly: a decision can be appealed within 14 days of notification. If there is no decision at all, the period is one month from the missed deadline. This is not legal advice.</li>
 </ul>
 
-<h3 id="request-text">Text for the GPS request</h3>
+<h3 id="request-text">Text for the next request</h3>
 
 <p>Change the line and date as you like.</p>
 
 <blockquote lang="bg">
     <p>Уважаеми господин Кмет,</p>
-    <p>На основание чл. 24 от Закона за достъп до обществена информация желая да ми бъде предоставена следната информация относно градския автобусен транспорт в Пловдив.</p>
+    <p>На основание чл. 24 и чл. 41е от Закона за достъп до обществена информация (ЗДОИ) желая да ми бъде предоставена, включително за повторно използване, следната информация относно градския автобусен транспорт в Пловдив.</p>
     <p>В решението по заявление с вх. № 26ДОИ-254/17.11.2026 г. се посочва, че общината събира и съхранява GPS данни за превозните средства и че оперативната база данни позволява генериране на индивидуални справки за отделно превозно средство, конкретен курс или дата. С оглед на това моля за:</p>
     <ol>
         <li>Справката или справките с GPS данни за линия № 1 за една дата – 14.10.2026 г., във вида, в който системата ги генерира: час на записа, географски координати, скорост, посока, линия и курс, доколкото тези полета се съдържат в нея. Ако справка по линия и дата не може да се генерира, моля за справките за отделните превозни средства, обслужвали линия № 1 на тази дата.</li>
@@ -138,8 +156,9 @@ include "partials/header.php";
         <li>Наличен документ, който описва видовете справки и полетата с данни в системата за автоматично позициониране на превозните средства (AVL), например ръководство или техническа спецификация.</li>
         <li>Договора, споразумението или условията, въз основа на които данните в реално време се предават на Google, както и наличната техническа документация за формата на този поток.</li>
         <li>Информация дали данни в реално време се предоставят на други лица или приложения освен Google, и ако да – на кои и при какви условия.</li>
+        <li>На основание чл. 41а1 от ЗДОИ – данните в реално време за местоположението на автобусите да бъдат предоставени за повторно използване чрез приложно-програмен интерфейс (API). Ако общината счита, че това изисква непропорционално усилие по смисъла на чл. 41а1, ал. 2, моля да посочи мотивите си, както и в какъв срок и с какви временни технически ограничения ще предостави данните.</li>
     </ol>
-    <p>Не искам изготвяне на обобщен масив или допълнителна обработка на данните. Не искам имена или други лични данни на водачите; ако се съдържат в документите, моля да бъдат заличени и да ми бъде предоставен достъп до останалата част.</p>
+    <p>По т. 1 и т. 2 не искам изготвяне на обобщен масив или допълнителна обработка на данните. Не искам имена или други лични данни на водачите; ако се съдържат в документите, моля да бъдат заличени и да ми бъде предоставен достъп до останалата част.</p>
     <p>Предпочитана форма: електронно копие, публикувано в Платформата и изпратено на посочения в профила адрес на електронна поща. За т. 1 и т. 2 моля за CSV, Excel или друг наличен машинночетим формат.</p>
 </blockquote>
 <?php include "partials/footer.php"; ?>
