@@ -9,6 +9,14 @@ include "partials/header.php";
 
 <p>Pushing for better public transport in Plovdiv, starting with open timetables and bus GPS data.</p>
 
+<h2>Why</h2>
+
+<p>The city pays for Plovdiv's buses, so its residents should be able to see how well they run. Open timetables and GPS data would let anyone check whether buses turn up on time, compare lines, and argue for improvements with evidence. They would also let anyone build a map or an app, instead of leaving that to Google.</p>
+
+<p>I work as a software engineer, and data is where I thought I could help. I began by making a free map of the network, then asked the municipality for the data to make it better.</p>
+
+<p><strong>Status, December 2026:</strong> I don't have time to take this further at the moment. If you would like to pick it up, see the <a href="#next-steps">next steps</a>.</p>
+
 <h2>Plovdiv Transit</h2>
 
 <p>I mapped the city's bus network from open data.</p>
@@ -63,4 +71,43 @@ include "partials/header.php";
         </ul>
     </li>
 </ul>
+<h2 id="next-steps">Next steps, if you want to pick this up</h2>
+
+<p>I have not done any of these yet. You don't need my permission to start, but <a href="contact">let me know</a> if you do, so that nobody does the same work twice.</p>
+
+<ol>
+    <li><strong>Request a small sample of GPS records.</strong> The municipality refused a full month for the whole network, but said its system can produce reports for a single vehicle, trip or date. Ask for one line on one day. There is a text you can use below.</li>
+    <li><strong>Ask on what terms live data goes to Google.</strong> The same text asks for the agreement and the technical documentation.</li>
+    <li><strong>Ask for the missing letter.</strong> It is no. 8861-1 of 9 December 2026, from the municipal transport enterprise (ОП „Организация и контрол на транспорта“). Quote my request, no. 26ДОИ-254/17.11.2026.</li>
+    <li><strong>Settle the reuse terms.</strong> The decision does not say under what licence the timetable data can be republished. Ask for an open licence, and for a permanent link to the latest version.</li>
+    <li><strong>Read the bus contract.</strong> The municipality says it is public at <a href="https://app.eop.bg/today/544808">app.eop.bg/today/544808</a>. Look for what it says about GPS tracking and who may use the data.</li>
+    <li><strong>Check the national access point.</strong> The municipality says it has submitted its timetable data there. I have not verified this.</li>
+</ol>
+
+<h3>How to file a request</h3>
+
+<ul>
+    <li>Register and submit it at <a href="https://pitay.government.bg/new-application">pitay.government.bg</a>, addressed to „Общинска администрация - Пловдив“.</li>
+    <li>The municipality has 14 days from registration to decide. It can extend this by up to 10 days for large requests.</li>
+    <li>When the status changes, log in and open „Електронно досие“ on your request. The decision and files were there, but not in the notification email I received.</li>
+    <li>Check quickly: a decision can be appealed within 14 days of notification. If there is no decision at all, the period is one month from the missed deadline. This is not legal advice.</li>
+</ul>
+
+<h3>Text for the GPS request</h3>
+
+<p>Change the line and date as you like.</p>
+
+<blockquote lang="bg">
+    <p>Уважаеми господин Кмет,</p>
+    <p>На основание чл. 24 от Закона за достъп до обществена информация желая да ми бъде предоставена следната информация относно градския автобусен транспорт в Пловдив.</p>
+    <p>В решението по заявление с вх. № 26ДОИ-254/17.11.2026 г. се посочва, че общината събира и съхранява GPS данни за превозните средства и че оперативната база данни позволява генериране на индивидуални справки за отделно превозно средство, конкретен курс или дата. С оглед на това моля за:</p>
+    <ol>
+        <li>Справката или справките с GPS данни за линия № 1 за една дата – 14.10.2026 г., във вида, в който системата ги генерира: час на записа, географски координати, скорост, посока, линия и курс, доколкото тези полета се съдържат в нея. Ако справка по линия и дата не може да се генерира, моля за справките за отделните превозни средства, обслужвали линия № 1 на тази дата.</li>
+        <li>Наличната справка за спазване на разписанията по линия № 1 за същата дата.</li>
+        <li>Наличен документ, който описва видовете справки и полетата с данни в системата за автоматично позициониране на превозните средства (AVL), например ръководство или техническа спецификация.</li>
+        <li>Договора, споразумението или условията, въз основа на които данните в реално време се предават на Google, както и наличната техническа документация за формата на този поток.</li>
+    </ol>
+    <p>Не искам изготвяне на обобщен масив или допълнителна обработка на данните. Не искам имена или други лични данни на водачите; ако се съдържат в документите, моля да бъдат заличени и да ми бъде предоставен достъп до останалата част.</p>
+    <p>Предпочитана форма: електронно копие, публикувано в Платформата и изпратено на посочения в профила адрес на електронна поща. За т. 1 и т. 2 моля за CSV, Excel или друг наличен машинночетим формат.</p>
+</blockquote>
 <?php include "partials/footer.php"; ?>
