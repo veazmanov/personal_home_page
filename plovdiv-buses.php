@@ -108,7 +108,7 @@ include "partials/header.php";
 
 <ol>
     <li><strong>Request a small sample of GPS records.</strong> The municipality refused a full month for the whole network, but said its system can produce reports for a single vehicle, trip or date. Ask for one line on one day. There is a <a href="#request-text">text you can use</a> below.</li>
-    <li><strong>Ask on what terms live data goes to Google.</strong> The same text asks for the agreement and the technical documentation.</li>
+    <li><strong>Ask on what terms live data goes to Google.</strong> The same text asks for the agreement, the technical documentation, and whether anyone else receives the data.</li>
     <li><strong>Ask for the missing letter.</strong> It is no. 8861-1 of 9 December 2026, from the municipal transport enterprise (ОП „Организация и контрол на транспорта“). Quote my request, no. 26ДОИ-254/17.11.2026.</li>
     <li><strong>Settle the reuse terms.</strong> The decision does not say under what licence the timetable data can be republished. Ask for an open licence, and for a permanent link to the latest version.</li>
     <li><strong>Read the bus contract.</strong> The municipality says it is public at <a href="https://app.eop.bg/today/544808">app.eop.bg/today/544808</a>. Look for what it says about GPS tracking and who may use the data.</li>
@@ -137,6 +137,7 @@ include "partials/header.php";
         <li>Наличната справка за спазване на разписанията по линия № 1 за същата дата.</li>
         <li>Наличен документ, който описва видовете справки и полетата с данни в системата за автоматично позициониране на превозните средства (AVL), например ръководство или техническа спецификация.</li>
         <li>Договора, споразумението или условията, въз основа на които данните в реално време се предават на Google, както и наличната техническа документация за формата на този поток.</li>
+        <li>Информация дали данни в реално време се предоставят на други лица или приложения освен Google, и ако да – на кои и при какви условия.</li>
     </ol>
     <p>Не искам изготвяне на обобщен масив или допълнителна обработка на данните. Не искам имена или други лични данни на водачите; ако се съдържат в документите, моля да бъдат заличени и да ми бъде предоставен достъп до останалата част.</p>
     <p>Предпочитана форма: електронно копие, публикувано в Платформата и изпратено на посочения в профила адрес на електронна поща. За т. 1 и т. 2 моля за CSV, Excel или друг наличен машинночетим формат.</p>
