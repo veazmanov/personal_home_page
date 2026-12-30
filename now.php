@@ -10,6 +10,10 @@ include "partials/header.php";
         <h2>December 2026</h2>
         <ol role="list">
             <li>
+                <time datetime="2026-12-30">30 December 2026</time>
+                I published <a href="https://github.com/veazmanov/grandma-phone">grandma-phone</a>, a guide and AI skill for turning an Android phone into a simple audiobook player: one big button that opens Storytel, and nothing else.
+            </li>
+            <li>
                 <time datetime="2026-12-29">29 December 2026</time>
                 I published <a href="https://github.com/veazmanov/finder-sensible">finder-sensible</a>, a small shell script that shows the full folder path in macOS Finder window titles and adds a path bar that starts at your home folder.
             </li>
