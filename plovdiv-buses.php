@@ -47,7 +47,7 @@ include "partials/header.php";
 
 <p><strong>The city already sends live bus data to Google. It should make that data public, and the law appears to require it.</strong></p>
 
-<p>Article 41а1 of Bulgaria's Access to Public Information Act (ЗДОИ) says that public bodies must provide "dynamic data", which includes real-time data, for reuse:</p>
+<p>Article 41а¹, paragraph 1, of Bulgaria's Access to Public Information Act (ЗДОИ) says that public bodies must provide "dynamic data", which includes real-time data, for reuse:</p>
 
 <blockquote lang="bg">
     <p>„Организациите от обществения сектор предоставят динамични данни за повторно използване с помощта на подходящи приложно-програмни интерфейси (API) непосредствено след придобиването на данните, а когато е приложимо - под формата на информационен масив за изтегляне.“</p>
@@ -55,7 +55,7 @@ include "partials/header.php";
 
 <p>In short: through an API, immediately after the data is collected. If that would take a disproportionate effort, the law allows a delay or temporary technical limits. The municipality's decision says it has no public API, but it does not mention this article or claim that exception.</p>
 
-<p>I am not a lawyer, and I read the law in a <a href="https://devnya-rs.justice.bg/upload/116416/zdoi.pdf">copy published by a Bulgarian court</a>. Have a lawyer check it before relying on it.</p>
+<p>I am not a lawyer, and the quote is from the <a href="https://lex.bg/laws/ldoc/2134929408">text of the law on lex.bg</a>, which includes amendments up to June 2026. Have a lawyer check it before relying on it.</p>
 
 <h2 id="map">The map</h2>
 
@@ -124,7 +124,7 @@ include "partials/header.php";
 <p>I have not done any of these yet. You don't need my permission to start, but <a href="contact">let me know</a> if you do, so that nobody does the same work twice.</p>
 
 <ol>
-    <li><strong>Ask for the live data under Article 41а1.</strong> This is the most important step. The <a href="#request-text">request text</a> below includes it.</li>
+    <li><strong>Ask for the live data under Article 41а¹.</strong> This is the most important step. The <a href="#request-text">request text</a> below includes it.</li>
     <li><strong>Request a small sample of GPS records.</strong> The municipality refused a full month for the whole network, but said its system can produce reports for a single vehicle, trip or date. Ask for one line on one day. There is a <a href="#request-text">text you can use</a> below.</li>
     <li><strong>Ask on what terms live data goes to Google.</strong> The same text asks for the agreement, the technical documentation, and whether anyone else receives the data.</li>
     <li><strong>Ask for the missing letter.</strong> It is no. 8861-1 of 9 December 2026, from the municipal transport enterprise (ОП „Организация и контрол на транспорта“). Quote my request, no. 26ДОИ-254/17.11.2026.</li>
@@ -156,7 +156,7 @@ include "partials/header.php";
         <li>Наличен документ, който описва видовете справки и полетата с данни в системата за автоматично позициониране на превозните средства (AVL), например ръководство или техническа спецификация.</li>
         <li>Договора, споразумението или условията, въз основа на които данните в реално време се предават на Google, както и наличната техническа документация за формата на този поток.</li>
         <li>Информация дали данни в реално време се предоставят на други лица или приложения освен Google, и ако да – на кои и при какви условия.</li>
-        <li>На основание чл. 41а1 от ЗДОИ – данните в реално време за местоположението на автобусите да бъдат предоставени за повторно използване чрез приложно-програмен интерфейс (API). Ако общината счита, че това изисква непропорционално усилие по смисъла на чл. 41а1, ал. 2, моля да посочи мотивите си, както и в какъв срок и с какви временни технически ограничения ще предостави данните.</li>
+        <li>На основание чл. 41а¹ от ЗДОИ – данните в реално време за местоположението на автобусите да бъдат предоставени за повторно използване чрез приложно-програмен интерфейс (API). Ако общината счита, че това изисква непропорционално усилие по смисъла на чл. 41а¹, ал. 2, моля да посочи мотивите си, както и в какъв срок и с какви временни технически ограничения ще предостави данните.</li>
     </ol>
     <p>По т. 1 и т. 2 не искам изготвяне на обобщен масив или допълнителна обработка на данните. Не искам имена или други лични данни на водачите; ако се съдържат в документите, моля да бъдат заличени и да ми бъде предоставен достъп до останалата част.</p>
     <p>Предпочитана форма: електронно копие, публикувано в Платформата и изпратено на посочения в профила адрес на електронна поща. За т. 1 и т. 2 моля за CSV, Excel или друг наличен машинночетим формат.</p>
