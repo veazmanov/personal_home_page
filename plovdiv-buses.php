@@ -9,7 +9,20 @@ include "partials/header.php";
 
 <p>Pushing for better public transport in Plovdiv, starting with open timetables and bus GPS data.</p>
 
-<h2>Why</h2>
+<p><strong>Status, December 2026:</strong> I don't have time to take this further at the moment. If you would like to pick it up, see the <a href="#next-steps">next steps</a>.</p>
+
+<h2>Contents</h2>
+
+<ul>
+    <li><a href="#why">Why this matters</a></li>
+    <li><a href="#timetables">What the timetables show</a></li>
+    <li><a href="#ask">What I am asking for</a></li>
+    <li><a href="#map">The map</a></li>
+    <li><a href="#request">The freedom-of-information request</a></li>
+    <li><a href="#next-steps">Next steps, if you want to pick this up</a></li>
+</ul>
+
+<h2 id="why">Why this matters</h2>
 
 <p><strong>Plovdiv's buses are bad.</strong> The press describes <a href="https://www.segabg.com/hot/category-bulgaria/plovdiv-xxi-vek-putnicite-cherpyat-ako-avtobusut-spre-na-spirkata">old, polluting buses that sometimes come every 30 minutes and sometimes drive straight past the stop</a>. In March 2026, <a href="https://www.mediapool.bg/v-plovdiv-transportat-e-zle-no-pak-mozhe-da-poskapne-news381640.html">thousands of people protested</a> about the poor service.</p>
 
@@ -17,9 +30,24 @@ include "partials/header.php";
 
 <p>The city still pays for the service, so its residents should be able to see what they are getting. Open timetables and GPS data would let anyone check whether buses turn up, and on time.</p>
 
-<p><strong>Status, December 2026:</strong> I don't have time to take this further at the moment. If you would like to pick it up, see the <a href="#next-steps">next steps</a>.</p>
+<h2 id="timetables">What the timetables show</h2>
 
-<h2>Plovdiv Transit</h2>
+<p><strong>Plovdiv's buses stop early.</strong> Campaigners want them to <a href="https://plovdivzahorata.org/trasnportniqt-paradoks-na-plovdiv/">run until 23:00</a>. I checked <a href="#request">the city's own timetable</a> for a normal weekday, Monday 14 December 2026:</p>
+
+<ul>
+    <li>The last bus on the whole network sets off at 22:55, on line 21.</li>
+    <li>On 22 of the 29 lines, the last bus sets off before 22:00.</li>
+    <li>On seven lines (15, 24, 25, 36, 93, 99 and 113), it sets off before 21:00.</li>
+    <li>Line 15 finishes first, at 20:07.</li>
+</ul>
+
+<p>These are planned departures from the first stop. They don't show whether the buses actually ran, which is why the GPS data matters.</p>
+
+<h2 id="ask">What I am asking for</h2>
+
+<p>The city already shares live bus data with Google. It should publish that data openly, so that anyone can build on it.</p>
+
+<h2 id="map">The map</h2>
 
 <p>I mapped the city's bus network from open data.</p>
 
@@ -27,7 +55,7 @@ include "partials/header.php";
     <li><a href="https://plovdiv-transit.azmanov.net/">https://plovdiv-transit.azmanov.net/</a></li>
 </ul>
 
-<h2>Freedom-of-information request</h2>
+<h2 id="request">The freedom-of-information request</h2>
 
 <p>I asked the municipality, under Bulgaria's freedom-of-information law, for its timetables and bus GPS data.</p>
 
@@ -45,29 +73,12 @@ include "partials/header.php";
     </li>
 </ul>
 
-<h3>What the timetables show</h3>
-
-<p><strong>Plovdiv's buses stop early.</strong> Campaigners want them to <a href="https://plovdivzahorata.org/trasnportniqt-paradoks-na-plovdiv/">run until 23:00</a>. I checked the city's own timetable for a normal weekday, Monday 14 December 2026:</p>
-
-<ul>
-    <li>The last bus on the whole network sets off at 22:55, on line 21.</li>
-    <li>On 22 of the 29 lines, the last bus sets off before 22:00.</li>
-    <li>On seven lines (15, 24, 25, 36, 93, 99 and 113), it sets off before 21:00.</li>
-    <li>Line 15 finishes first, at 20:07.</li>
-</ul>
-
-<p>These are planned departures from the first stop. They don't show whether the buses actually ran, which is why the GPS data matters.</p>
-
 <h3>What is still missing</h3>
 
 <ul>
     <li>The GPS records I asked for, for October 2026. The municipality says it has no ready-made extract, and that the law does not require it to compile one.</li>
     <li>A letter from its transport department, listed as an attachment to the decision but not in the files I downloaded.</li>
 </ul>
-
-<h3>What I am asking for</h3>
-
-<p>The city already shares live bus data with Google. It should publish that data openly, so that anyone can build on it.</p>
 
 <h3>Timeline</h3>
 
@@ -90,12 +101,13 @@ include "partials/header.php";
         </ul>
     </li>
 </ul>
+
 <h2 id="next-steps">Next steps, if you want to pick this up</h2>
 
 <p>I have not done any of these yet. You don't need my permission to start, but <a href="contact">let me know</a> if you do, so that nobody does the same work twice.</p>
 
 <ol>
-    <li><strong>Request a small sample of GPS records.</strong> The municipality refused a full month for the whole network, but said its system can produce reports for a single vehicle, trip or date. Ask for one line on one day. There is a text you can use below.</li>
+    <li><strong>Request a small sample of GPS records.</strong> The municipality refused a full month for the whole network, but said its system can produce reports for a single vehicle, trip or date. Ask for one line on one day. There is a <a href="#request-text">text you can use</a> below.</li>
     <li><strong>Ask on what terms live data goes to Google.</strong> The same text asks for the agreement and the technical documentation.</li>
     <li><strong>Ask for the missing letter.</strong> It is no. 8861-1 of 9 December 2026, from the municipal transport enterprise (ОП „Организация и контрол на транспорта“). Quote my request, no. 26ДОИ-254/17.11.2026.</li>
     <li><strong>Settle the reuse terms.</strong> The decision does not say under what licence the timetable data can be republished. Ask for an open licence, and for a permanent link to the latest version.</li>
@@ -103,7 +115,7 @@ include "partials/header.php";
     <li><strong>Check the national access point.</strong> The municipality says it has submitted its timetable data there. I have not verified this.</li>
 </ol>
 
-<h3>How to file a request</h3>
+<h3 id="how-to-file">How to file a request</h3>
 
 <ul>
     <li>Register and submit it at <a href="https://pitay.government.bg/new-application">pitay.government.bg</a>, addressed to „Общинска администрация - Пловдив“.</li>
@@ -112,7 +124,7 @@ include "partials/header.php";
     <li>Check quickly: a decision can be appealed within 14 days of notification. If there is no decision at all, the period is one month from the missed deadline. This is not legal advice.</li>
 </ul>
 
-<h3>Text for the GPS request</h3>
+<h3 id="request-text">Text for the GPS request</h3>
 
 <p>Change the line and date as you like.</p>
 
