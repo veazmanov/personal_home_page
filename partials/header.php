@@ -2,7 +2,7 @@
 $title = $title ?? "Victor Azmanov";
 ?>
 <!doctype html>
-<html lang="en">
+<html lang="<?= htmlspecialchars($lang ?? 'en') ?>">
 
 <head>
     <meta charset="UTF-8">
@@ -48,6 +48,9 @@ $title = $title ?? "Victor Azmanov";
         } catch {}
         theme.apply();
     </script>
+<?php foreach ($translations ?? [] as $code => $path): ?>
+    <link rel="alternate" hreflang="<?= htmlspecialchars($code) ?>" href="https://azmanov.net/<?= htmlspecialchars($path) ?>">
+<?php endforeach; ?>
     <link rel="stylesheet" href="/style.css?v=<?= filemtime(__DIR__ . '/../style.css') ?>">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -69,4 +72,15 @@ $title = $title ?? "Victor Azmanov";
 </div>
 <?php else: ?>
 <p class="back-link"><a href="<?= htmlspecialchars($backHref ?? '/') ?>">← <?= htmlspecialchars($backLabel ?? 'Home') ?></a></p>
+<?php endif; ?>
+<?php if (!empty($translations)): ?>
+<nav class="lang-switch" aria-label="Language / Език">
+<?php foreach ($translations as $code => $path): $name = ["en" => "English", "bg" => "Български"][$code]; ?>
+<?php if ($code === ($lang ?? 'en')): ?>
+    <strong lang="<?= $code ?>" aria-current="page"><?= $name ?></strong>
+<?php else: ?>
+    <a href="<?= htmlspecialchars($path) ?>" lang="<?= $code ?>" hreflang="<?= $code ?>"><?= $name ?></a>
+<?php endif; ?>
+<?php endforeach; ?>
+</nav>
 <?php endif; ?>

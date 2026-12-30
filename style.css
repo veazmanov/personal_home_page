@@ -964,3 +964,16 @@ article a:not(.home-tile):not(.project-tile):hover {
         margin-left: 0;
     }
 }
+
+/* English / Български switch, on pages that set $translations (see header.php) */
+.lang-switch {
+    display: flex;
+    gap: 0.5em;
+}
+
+.lang-switch > * + *::before {
+    content: "|";
+    display: inline-block;
+    margin-right: 0.5em;
+    font-weight: normal;
+}
