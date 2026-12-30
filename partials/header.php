@@ -17,17 +17,17 @@ $title = $title ?? "Victor Azmanov";
     <meta property="og:site_name" content="Victor Azmanov">
     <meta property="og:title" content="<?= htmlspecialchars($title) ?>">
     <meta property="og:description" content="<?= htmlspecialchars($description) ?>">
-    <meta property="og:url" content="<?= htmlspecialchars('https://vjbe.net' . ($canonicalPath ?? strtok($_SERVER['REQUEST_URI'] ?? '/', '?'))) ?>">
-    <meta property="og:image" content="https://vjbe.net/preview.jpg">
+    <meta property="og:url" content="<?= htmlspecialchars('https://azmanov.net' . ($canonicalPath ?? strtok($_SERVER['REQUEST_URI'] ?? '/', '?'))) ?>">
+    <meta property="og:image" content="https://azmanov.net/preview.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Victor Azmanov, vjbe.net">
+    <meta property="og:image:alt" content="Victor Azmanov, azmanov.net">
     <meta name="twitter:card" content="summary_large_image">
 <?php endif; ?>
 
     <script>
-        // The light/dark choice (see footer.php) is a cookie shared by all of vjbe.net:
-        // essays.vjbe.net, writing.vjbe.net and the Tufte CSS theme.js use the same one.
+        // The light/dark choice (see footer.php) is a cookie. azmanov.net keeps its own;
+        // on vjbe.net it is shared by all subdomains (essays, writing, the Tufte CSS theme.js).
         // No cookie means: follow the system.
         const theme = {
             get: () => (document.cookie.match(/(?:^|; )tufte-theme=(light|dark)/) || [])[1],

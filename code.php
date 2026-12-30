@@ -51,7 +51,7 @@ include "partials/header.php";
     </a>
     <a class="project-tile" href="https://github.com/veazmanov/personal_home_page">
         <h2>This Website</h2>
-        <p>The source code of vjbe.net, on GitHub.</p>
+        <p>The source code of azmanov.net, on GitHub.</p>
     </a>
 </section>
 <?php include "partials/footer.php"; ?>

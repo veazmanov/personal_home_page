@@ -12,7 +12,7 @@ $results = search($docs ?? [], $terms);
 if ($q !== '') header('X-Robots-Tag: noindex'); // keep result pages out of search engines
 
 $title = $q !== '' ? "Search: $q" : "Search";
-$description = "Search the pages, papers, slides, documents, videos and web clippings on vjbe.net.";
+$description = "Search the pages, papers, slides, documents, videos and web clippings on azmanov.net.";
 include "partials/header.php";
 
 function search_hit(array $part, array $terms): string

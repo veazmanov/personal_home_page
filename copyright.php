@@ -7,7 +7,7 @@ include "partials/header.php";
 
 <p class="copyright-mark"><?php include "partials/cc0-icon.php"; ?></p>
 
-<p>To the extent possible under law, I have dedicated everything I have made on this site to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>. That covers the text, slides, videos, code and images I made myself, on vjbe.net and on the subdomains it links to.</p>
+<p>To the extent possible under law, I have dedicated everything I have made on this site to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a>. That covers the text, slides, videos, code and images I made myself, on azmanov.net, vjbe.net and the subdomains they link to.</p>
 
 <h2>What this means</h2>
 

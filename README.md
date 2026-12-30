@@ -1,4 +1,4 @@
-# vjbe.net
+# azmanov.net
 
 This is my personal 'home-page' web-site on the 'net, as the kids are calling it these days. 
 

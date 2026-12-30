@@ -11,4 +11,4 @@ deploy . home
 
 echo
 echo "🚀 Homepage deployment complete!"
-echo "Check it out live at: https://vjbe.net"
+echo "Check it out live at: https://azmanov.net"

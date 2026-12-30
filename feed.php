@@ -2,7 +2,9 @@
 // RSS feed of videos and clippings, built from the same JSON as their pages.
 require __DIR__ . '/lib/videos.php';
 
-const SITE = 'https://vjbe.net';
+const SITE = 'https://azmanov.net';
+// Item IDs keep the old domain, so feed readers don't show old items as new.
+const GUID_SITE = 'https://vjbe.net';
 
 function x(string $s): string
 {
@@ -49,14 +51,14 @@ echo '<?xml version="1.0" encoding="UTF-8"?>', "\n";
 <channel>
     <title>Victor Azmanov</title>
     <link><?= SITE ?>/</link>
-    <description>Videos and web clippings from vjbe.net.</description>
+    <description>Videos and web clippings from azmanov.net.</description>
     <language>en</language>
     <atom:link href="<?= SITE ?>/feed" rel="self" type="application/rss+xml"/>
 <?php foreach ($items as $i): ?>
     <item>
         <title><?= x($i['title']) ?></title>
         <link><?= x($i['link']) ?></link>
-        <guid><?= x($i['link']) ?></guid>
+        <guid><?= x(str_replace(SITE . '/', GUID_SITE . '/', $i['link'])) ?></guid>
 <?php if ($i['time'] !== null): ?>
         <pubDate><?= gmdate(DATE_RSS, $i['time']) ?></pubDate>
 <?php endif; ?>
