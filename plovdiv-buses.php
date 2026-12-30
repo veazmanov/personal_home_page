@@ -11,9 +11,11 @@ include "partials/header.php";
 
 <h2>Why</h2>
 
-<p>The city pays for Plovdiv's buses, so its residents should be able to see how well they run. Open timetables and GPS data would let anyone check whether buses turn up on time, compare lines, and argue for improvements with evidence. They would also let anyone build a map or an app, instead of leaving that to Google.</p>
+<p><strong>Plovdiv's buses are bad.</strong> The press describes <a href="https://www.segabg.com/hot/category-bulgaria/plovdiv-xxi-vek-putnicite-cherpyat-ako-avtobusut-spre-na-spirkata">old, polluting buses that sometimes come every 30 minutes and sometimes drive straight past the stop</a>. In March 2026, <a href="https://www.mediapool.bg/v-plovdiv-transportat-e-zle-no-pak-mozhe-da-poskapne-news381640.html">thousands of people protested</a> about the poor service.</p>
 
-<p>I work as a software engineer, and data is where I thought I could help. I began by making a free map of the network, then asked the municipality for the data to make it better.</p>
+<p>Plovdiv is also <a href="https://www.mediapool.bg/v-plovdiv-transportat-e-zle-no-pak-mozhe-da-poskapne-news381640.html">the only large city in Bulgaria where public transport is entirely private</a>, according to Mediapool in March 2026. The municipality sold its own bus company in 2007. It has since set up a new one, Ecobus, but in March that company still had no buses.</p>
+
+<p>The city still pays for the service, so its residents should be able to see what they are getting. Open timetables and GPS data would let anyone check whether buses turn up, and on time.</p>
 
 <p><strong>Status, December 2026:</strong> I don't have time to take this further at the moment. If you would like to pick it up, see the <a href="#next-steps">next steps</a>.</p>
 
