@@ -832,6 +832,22 @@ article a:not(.home-tile):not(.project-tile):hover {
     font-size: 0.8rem;
 }
 
+.code-figure {
+    max-width: 640px;
+    margin: 1.5rem auto;
+}
+
+.code-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.code-figure figcaption {
+    margin-top: 0.5rem;
+}
+
 /* Links shown as their own URL; let long ones wrap on narrow screens */
 .bare-links a {
     overflow-wrap: anywhere;

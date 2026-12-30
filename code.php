@@ -5,8 +5,17 @@ include "partials/header.php";
 ?>
     <h1><?= htmlspecialchars($title) ?></h1>
 
+<?php /* Retired quote:
 <p><em>I am not a visionary. I'm an engineer. I'm happy with the people who are wandering around looking at the stars but I am looking at the ground and I want to fix the pothole before I fall in.</em><br>
 <span class="attribution">— Linus Torvalds, “The mind behind Linux”, TED interview (2016)</span></p>
+*/ ?>
+<figure class="code-figure">
+    <a href="https://memes.vjbe.net/m/how-to-build-software"><img src="/how-to-build-software.webp" alt="Cartoon. Not like this: a wheel, two wheels, a car body, then a car, with an unhappy customer until the end. Like this: a skateboard, a scooter, a bicycle, a motorbike, then a car, with a customer who gets happier at each step." width="1400" height="891"></a>
+    <figcaption class="attribution">Drawing by Henrik Kniberg</figcaption>
+</figure>
+
+<p><em>Test in production.</em><br>
+<span class="attribution">— <a href="https://github.com/foamdino">Kev Jackson</a></span></p>
 
 <section class="project-grid">
     <a class="project-tile" href="https://timeline.app.vjbe.net/">
