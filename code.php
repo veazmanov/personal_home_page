@@ -11,7 +11,7 @@ include "partials/header.php";
 */ ?>
 <div class="code-intro">
 <figure class="code-figure">
-    <a href="https://memes.vjbe.net/m/how-to-build-software"><img src="/how-to-build-software.webp" alt="Cartoon. Not like this: a wheel, two wheels, a car body, then a car, with an unhappy customer until the end. Like this: a skateboard, a scooter, a bicycle, a motorbike, then a car, with a customer who gets happier at each step." width="1400" height="891"></a>
+    <img src="/how-to-build-software.webp" alt="Cartoon. Not like this: a wheel, two wheels, a car body, then a car, with an unhappy customer until the end. Like this: a skateboard, a scooter, a bicycle, a motorbike, then a car, with a customer who gets happier at each step." width="1400" height="891">
     <figcaption class="attribution">Drawing by Henrik Kniberg</figcaption>
 </figure>
 <blockquote class="code-quote">

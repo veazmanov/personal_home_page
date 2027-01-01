@@ -857,18 +857,14 @@ article a:not(.home-tile):not(.project-tile):hover {
     margin: 0;
 }
 
-.code-figure a {
-    display: block;
-    padding: 1rem;
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: 10px;
-}
-
 .code-figure img {
     display: block;
     width: 100%;
     height: auto;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
 }
 
 .code-figure figcaption {

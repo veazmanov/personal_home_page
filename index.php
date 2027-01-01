@@ -37,7 +37,7 @@ include "partials/header.php";
     </a>
       <a class="home-tile" href="clippings">
           <h2>Web Clippings <span class="tile-emoji" aria-hidden="true">✂️</span></h2>
-          <p>Cool stuff on the 'net, and memes.</p>
+          <p>Cool stuff on the 'net.</p>
       </a>
 </div>
 </section>
