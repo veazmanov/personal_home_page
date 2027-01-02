@@ -6,7 +6,8 @@
     <a href="/copyright" title="CC0: no rights reserved">No rights reserved</a> -
     <a href="/search">Search</a> -
     <a href="/feed" title="Subscribe to new videos and clippings">RSS</a> -
-    <a href="mailto:victor@azmanov.net">victor@azmanov.net</a>
+    <a href="mailto:victor@azmanov.net">victor@azmanov.net</a> -
+    <a class="github-link" href="https://github.com/veazmanov" rel="me" title="GitHub" aria-label="veazmanov on GitHub"><?php include __DIR__ . "/github-icon.php"; ?> veazmanov</a>
     <span class="theme-switch" hidden>- <button type="button"></button></span>
 </footer>
 

@@ -603,10 +603,16 @@ article a:not(.home-tile):not(.project-tile):hover {
     margin-bottom: 0.15rem;
 }
 
-.orcid-icon {
+.orcid-icon,
+.github-icon {
     width: 1em;
     height: 1em;
     vertical-align: -0.125em;
+}
+
+/* Keep the icon and the name on one line */
+.github-link {
+    white-space: nowrap;
 }
 
 .cc-icon {
