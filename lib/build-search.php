@@ -10,8 +10,11 @@
 //   - the web versions of papers that writing.vjbe.net/academic links to, so
 //     deploy the essays before this site
 //
-// PDFs, captions and papers are kept in .search-cache/ and only downloaded again when
-// they change. Needs pdftotext (brew install poppler). If anything goes wrong
+// PDFs, captions, papers and OCR text are kept in .search-cache/ and only
+// downloaded again when they change. Needs pdftotext (brew install poppler).
+// A scanned PDF has no text; it is OCR'd with tesseract, if the entry in
+// data/search-pdfs.json has an "ocr" language like "bul+eng"
+// (brew install tesseract tesseract-lang). If anything goes wrong
 // the old index stays as it was.
 
 if (PHP_SAPI !== 'cli') {
@@ -58,11 +61,41 @@ function download(string $url): string
     return $file;
 }
 
-function pdf_parts(string $url): array
+// The text of a scanned PDF: pdftoppm renders each page, tesseract reads it.
+// The OCR text is cached next to the download, so it runs only once per file.
+function ocr_pages(string $url, string $file, string $lang): array
 {
-    exec('pdftotext -enc UTF-8 ' . escapeshellarg(download($url)) . ' -', $out, $code);
+    $cache = preg_replace('/\.pdf$/', '', $file) . ".$lang.txt";
+    if (is_file($cache) && filemtime($cache) >= filemtime($file)) return explode("\f", file_get_contents($cache));
+
+    exec('pdftoppm -r 200 -gray -png ' . escapeshellarg($file) . ' ' . escapeshellarg("$file.ocr"), $_, $code);
+    if ($code !== 0) fail("pdftoppm couldn't render $url");
+    $pages = [];
+    foreach (glob("$file.ocr-*.png") as $png) {
+        unset($out);
+        exec('tesseract ' . escapeshellarg($png) . ' - -l ' . escapeshellarg($lang) . ' 2>/dev/null', $out, $code);
+        if ($code !== 0) fail("couldn't OCR $url (is tesseract installed with '$lang' language data?)");
+        $pages[] = implode("\n", $out);
+        unlink($png);
+    }
+    if (!$pages) fail("no pages rendered from $url");
+    file_put_contents($cache, implode("\f", $pages));
+    return $pages;
+}
+
+function pdf_parts(array $pdf): array
+{
+    $url = $pdf['url'];
+    $file = download($url);
+    exec('pdftotext -enc UTF-8 ' . escapeshellarg($file) . ' -', $out, $code);
     if ($code !== 0) fail("pdftotext couldn't read $url (is it installed?)");
     $pages = explode("\f", implode("\n", $out));
+
+    // No letters anywhere: a scan. OCR it, if the entry asks for it.
+    if (!array_filter($pages, fn($t) => preg_match('/\p{L}/u', $t))) {
+        echo "  no text in $url, running OCR (" . ($pdf['ocr'] ?? 'eng') . ")\n";
+        $pages = ocr_pages($url, $file, $pdf['ocr'] ?? 'eng');
+    }
 
     // Leave out page numbers, and footers that are on more than half of the pages
     $seen = [];
@@ -195,7 +228,7 @@ foreach (load_videos() as $v) {
 foreach ($pdfs as $p) {
     $docs[] = [
         'type' => $p['type'], 'title' => $p['title'], 'url' => $p['url'],
-        'date' => $p['date'], 'meta' => '', 'about' => '', 'parts' => pdf_parts($p['url']),
+        'date' => $p['date'], 'meta' => '', 'about' => '', 'parts' => pdf_parts($p),
     ];
 }
 
