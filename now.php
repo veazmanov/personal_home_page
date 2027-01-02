@@ -7,6 +7,16 @@ include "partials/header.php";
     <h1><?= htmlspecialchars($title) ?></h1>
 
     <section>
+        <h2>January 2027</h2>
+        <ol role="list">
+            <li>
+                <time datetime="2027-01-02">2 January 2027</time>
+                I published <a href="https://github.com/veazmanov/mac-sensible">mac-sensible</a>, an AI skill and set of shell scripts for making a Mac simpler, more transparent and easier to reproduce. It starts with a read-only audit, and you approve every change.
+            </li>
+        </ol>
+    </section>
+
+    <section>
         <h2>December 2026</h2>
         <ol role="list">
             <li>
