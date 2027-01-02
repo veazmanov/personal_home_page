@@ -907,7 +907,7 @@ article a:not(.home-tile):not(.project-tile):hover {
 
 
 /* =========================
-   Search (search.php; results reuse the clippings styles)
+   Search (search.php and the search bar on clippings.php; results reuse the clippings styles)
 ========================= */
 
 .search-form {
@@ -956,7 +956,8 @@ article a:not(.home-tile):not(.project-tile):hover {
     margin-bottom: 0.35rem;
 }
 
-.search-hits mark {
+.search-hits mark,
+.clip-note mark {
     background: none;
     color: inherit;
     font-weight: 700;
