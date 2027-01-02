@@ -5,7 +5,8 @@
     <a href="https://samizdat.vjbe.net/2026-08-25-CV-1-2.pdf">Download CV</a> -
     <a href="/copyright" title="CC0: no rights reserved">No rights reserved</a> -
     <a href="/search">Search</a> -
-    <a href="/feed" title="Subscribe to new videos and clippings">RSS</a>
+    <a href="/feed" title="Subscribe to new videos and clippings">RSS</a> -
+    <a href="mailto:victor@azmanov.net">victor@azmanov.net</a>
     <span class="theme-switch" hidden>- <button type="button"></button></span>
 </footer>
 
